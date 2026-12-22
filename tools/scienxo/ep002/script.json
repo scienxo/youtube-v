@@ -1,0 +1,14 @@
+[
+{"scene":"hook","text":"On Christmas Eve, nineteen oh six, sailors at sea heard something impossible.","cap":"On Christmas Eve, 1906, sailors at sea heard something impossible.","pause":0.3},
+{"scene":"hook","text":"A human voice and music, coming through the air, with no wires at all.","pause":0.45},
+{"scene":"waves","text":"The idea began with scientist James Clerk Maxwell, who predicted invisible electromagnetic waves in the eighteen sixties.","cap":"It began with scientist James Clerk Maxwell, who predicted invisible electromagnetic waves in the 1860s."},
+{"scene":"waves","text":"In eighteen eighty-seven, Heinrich Hertz proved those waves were real.","cap":"In 1887, Heinrich Hertz proved those waves were real.","pause":0.4},
+{"scene":"atlantic","text":"Then Guglielmo Marconi turned them into wireless messages.","pause":0.2},
+{"scene":"atlantic","text":"In nineteen oh one, his signal crossed the Atlantic Ocean, from England to Newfoundland.","cap":"In 1901, his signal crossed the Atlantic Ocean, from England to Newfoundland.","pause":0.4},
+{"scene":"how","text":"So how does radio work?","pause":0.2},
+{"scene":"how","text":"A transmitter makes electric current race back and forth in an antenna."},
+{"scene":"how","text":"That sends out radio waves at the speed of light."},
+{"scene":"how","text":"Your radio's antenna catches them, tunes in one station, and turns the waves back into sound.","pause":0.45},
+{"scene":"today","text":"Today, the same waves carry radio, TV, Wi-Fi, and your phone's signal.","pause":0.4},
+{"scene":"end","text":"Follow Scienxo for more amazing inventions, and share this with a friend who loves science!"}
+]

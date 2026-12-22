@@ -1,0 +1,67 @@
+# Scienxo daily video runbook
+
+Every day Scienxo publishes TWO YouTube videos through Sonap (channel "Scienxo", id `f7a5583e-e2b3-409f-ba44-62a35914b6ee`):
+
+| Video | Format | Length | Publish time |
+|---|---|---|---|
+| Short | 1080x1920 (9:16), title ends with `#Shorts` | 45–75 s (always 15–90 s) | 8:30 PM Sri Lanka = 15:00 UTC |
+| Long video | 1920x1080 (16:9) | MORE than 10 minutes (target 10.5–12 min) | 10:30 PM Sri Lanka = 17:00 UTC |
+
+The topic for each date is in the schedule sheet (Claude Sheet): https://claude.ai/artifact/Er8PWbxFALqYg444seVVG8
+(Sheet "Schedule": A Date, B Day, C Time SL, D Time UTC, E Format, F Series, G Title, H Length, I Status. Short and long video for a date are on consecutive rows; the long video goes deeper into the same topic.)
+
+## Quality rules (owner's requirements)
+- Proper, clear international English; facts must be accurate (verify dates/names/numbers with web search; present disputed history fairly, e.g. "is often credited", "some historians question").
+- Animated vector scenes that illustrate exactly what the narration says (no real-person likenesses: use the generic `bust` silhouette).
+- Clear, attractive voice: Kokoro TTS voice `af_heart`, speed 1.0 (0.92 for quotes).
+- Closed captions burned into the video (word-by-word highlight), short caption lines.
+- Every video asks viewers to share and follow; every video gets its own custom thumbnail (16:9 JPG 1280x720).
+- Short description, then the hashtags below (pass them as Sonap `tags`, NOT in the body; Sonap appends them).
+- Long-video description includes YouTube chapter timestamps (0:00 Intro, then each chapter).
+- Hashtags (exactly these 15): #Scienxo #Science #ScienceFacts #AmazingDiscoveries #LearnSomethingNew #Space #Universe #Technology #ScienceExplained #DidYouKnow #InterestingFacts #MindBlowingFacts #Education #DiscoverScience #ScientificDiscoveries
+- Do NOT pass the keyword tag list to Sonap `tags` (it splits them into broken hashtags). Keyword tags are stored on the Sonap channel.
+
+## Setup in a fresh workspace
+```bash
+cd /home/claude
+git clone --depth 1 https://github.com/scienxo/youtube-v
+cp -r youtube-v/tools/scienxo /home/claude/scienxo
+pip install --break-system-packages -q kokoro-onnx soundfile cairocffi
+mkdir -p models && cd models
+curl -sSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+curl -sSL -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+```
+Fonts used: Anton (headings), Fira Sans (body). Check `fc-list`; if missing, install fonts-firasans / download Anton from Google Fonts GitHub.
+
+## Short (vertical) — engine.py
+1. Write `epNNN/script.json`: list of lines `{"scene": "<name>", "text": "<spoken text, numbers in words>", "cap": "<caption text with digits>", "pause": 0.3}`. Last scene must be `"end"` (follow/share card).
+2. `python3 tts.py epNNN/script.json epNNN/voice af_heart` → voice.wav + voice.json (line timings).
+3. Write `epNNN/scenes.py` with one draw function per scene `f(cr, t, rel, dur)` (see ep001/ep002), plus `SCENES`, `SERIES` ("HOW IT WAS INVENTED #N" or the series name + number), `NEXT` (tomorrow's topic).
+   Use `cr.new_path()` before arcs/paths. Avoid unicode symbols missing from fonts (e.g. ♪ — use `note()` from ep002).
+4. Check stills: `engine.still(...)`, look at them, fix overlaps.
+5. Render: `engine.render('epNNN', SCENES, SERIES, NEXT, 'epNNN/scienxo_epNNN_<slug>.mp4')`.
+
+## Long video (16:9) — long.py (+ scenes_radio.py for extra scene types)
+1. Write `longNNN/script.json` (see examples/). Lines may start a visual block with `"v": {...}`; following lines without `v` continue that block and reveal its steps.
+   Available block types: title(icon: "radio" or default telephone; t, t2, sub), chapter(n, t), facts(head, items[≤4]), person(name, items), bigdate(d, label), timeline(head, items[[year,label]...5]), count(n,label), end(next),
+   telegraph, harmonic, reed, versus, call, diagram, exchange, evolution, emwave, spark, route(a,b,year,dist,q1), titanic, broadcast, radiohow, amfm, tuning, waveuses, deepspace.
+   Add new topic-specific scene functions in a new `scenes_<topic>.py` that does `L.SCENES.update(...)` (copy the pattern of scenes_radio.py). Each new topic needs a few custom animated scenes that show the science (e.g. a tyre with air molecules, a light bulb filament heating up).
+2. Aim for ~1,800–2,000 spoken words, 8–10 chapters. TTS, then check `voice.json` duration is > 600 s. If short, add a facts block and splice it in (see examples/long002_extra.json) or extend the script and re-run TTS.
+3. `import scenes_xxx, long as L; L.stills(...)` → check every block; then `L.render('longNNN', 'longNNN/<file>.mp4')` (~6 min).
+4. Chapter timestamps: from `L.load()` blocks of type chapter (`int(b['a']+0.2)`).
+
+## Thumbnails
+Draw with cairo at 1920x1080 using `long.bg_surface()`, big Anton headline (white + amber), an icon of the topic, coloured pills; save 1280x720 JPG quality 92. Look at it before uploading.
+
+## Upload + schedule
+```bash
+cd /home/claude/youtube-v
+mkdir -p shorts/epNNN videos/longNNN
+cp ... ; git add -A; git commit -m "..."; git -c push.negotiate=true push
+```
+Then Sonap: `import_media` with `channel_id` + `github_path` (video and thumbnail), then `schedule_post` with `channel_ids=[Scienxo]`, `scheduled_at` (15:00Z Short / 17:00Z long, on the right date), title, body, `tags` = the 15 hashtags, `media_ids=[video, thumbnail]`.
+If a publish time has already passed, use `publish_content` with `publish_now: true` instead.
+
+## Update the sheet
+Set column I to "Scheduled" (or "Published") and column H to the real length for the rows you made.
+Also copy new tools/scenes back into `tools/scienxo/` and push, so the next run can reuse them.

@@ -1,0 +1,54 @@
+{
+ "duration": 35.227,
+ "lines": [
+  {
+   "scene": "",
+   "v": {
+    "type": "facts",
+    "head": "AMAZING RADIO FACTS",
+    "items": [
+     "Some radio waves are longer than a football field",
+     "Lightning makes radio crackles",
+     "Our galaxy gives off radio waves",
+     "The Sun can disrupt radio on Earth"
+    ]
+   },
+   "extra": {},
+   "text": "Before we finish, here are some amazing radio facts.",
+   "start": 0.6,
+   "end": 3.445
+  },
+  {
+   "scene": "",
+   "v": null,
+   "extra": {},
+   "text": "Some radio waves are longer than a football field, while others, like microwaves, are shorter than your fingernail.",
+   "start": 3.725,
+   "end": 10.294
+  },
+  {
+   "scene": "",
+   "v": null,
+   "extra": {},
+   "text": "Lightning gives off radio waves too. That's why you can hear crackles on AM radio during a thunderstorm.",
+   "start": 10.574,
+   "end": 16.771
+  },
+  {
+   "scene": "",
+   "v": null,
+   "extra": {},
+   "text": "In the early 1930s, engineer Karl Jansky noticed a strange radio hiss. It was coming from the center of our own galaxy, the Milky Way.",
+   "start": 17.051,
+   "end": 26.277
+  },
+  {
+   "scene": "",
+   "v": null,
+   "extra": {},
+   "text": "And the Sun is a powerful source of radio waves. Big solar storms can even disrupt radio signals here on Earth.",
+   "start": 26.557,
+   "end": 33.427
+  }
+ ]
+}

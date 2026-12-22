@@ -1,0 +1,21 @@
+[
+{"scene":"hook","text":"One sentence changed how the whole world talks.","pause":0.4},
+{"scene":"call","text":"March tenth, eighteen seventy-six. Boston.","cap":"March 10, 1876. Boston."},
+{"scene":"call","text":"Alexander Graham Bell spoke into a strange new machine.","pause":0.35},
+{"scene":"call","text":"Mister Watson, come here. I want to see you.","cap":"\"Mr. Watson, come here. I want to see you.\"","speed":0.92,"pause":0.4},
+{"scene":"call","text":"In the next room, Watson heard every word."},
+{"scene":"call","text":"It was the first telephone call in history.","pause":0.5},
+{"scene":"how","text":"But how did it actually work?","pause":0.35},
+{"scene":"how","text":"When you speak, your voice makes sound waves."},
+{"scene":"how","text":"They shake a thin, flexible sheet called a diaphragm."},
+{"scene":"how","text":"Those tiny shakes change an electric current."},
+{"scene":"how","text":"The current races down the wire."},
+{"scene":"how","text":"At the other end, a second diaphragm shakes in exactly the same way,"},
+{"scene":"how","text":"turning electricity back into sound.","pause":0.5},
+{"scene":"race","text":"And here's the twist.","pause":0.3},
+{"scene":"race","text":"On the same day Bell's patent was filed, another inventor, Elisha Gray, brought a very similar idea to the same patent office."},
+{"scene":"race","text":"Bell got the patent, and history remembers his name.","pause":0.45},
+{"scene":"today","text":"Today, billions of phones still use the same big idea:"},
+{"scene":"today","text":"sound into electricity, and back again.","pause":0.5},
+{"scene":"end","text":"Follow Scienxo for more amazing inventions, and share this with a friend who loves science!"}
+]
