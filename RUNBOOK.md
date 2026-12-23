@@ -45,6 +45,9 @@ Fonts used: Anton (headings), Fira Sans (body). Check `fc-list`; if missing, ins
 1. Write `longNNN/script.json` (see examples/). Lines may start a visual block with `"v": {...}`; following lines without `v` continue that block and reveal its steps.
    Available block types: title(icon: "radio" or default telephone; t, t2, sub), chapter(n, t), facts(head, items[≤4]), person(name, items), bigdate(d, label), timeline(head, items[[year,label]...5]), count(n,label), end(next),
    telegraph, harmonic, reed, versus, call, diagram, exchange, evolution, emwave, spark, route(a,b,year,dist,q1), titanic, broadcast, radiohow, amfm, tuning, waveuses, deepspace.
+   scenes_tyre.py adds: title icon "tyre", bumpy, vulcan, aerial, yard, race, detach, ride(a,b,year,dist), molecules, contact, blackwhite, layers, tread, airless, and a cleaner count (no telephone label). Import scenes_radio before scenes_tyre. ep003/scenes.py has reusable tyre(), wheel_solid(), molecules(), cobbles().
+   Pronunciation: Kokoro says "Michelin" wrongly; write "Meesh-lahn" in text and "Michelin" in cap. Check odd names with k.tokenizer.phonemize(word,'en-us').
+   Thumbnails: see thumbs_tyre.py (copy and change the lines/pills).
    Add new topic-specific scene functions in a new `scenes_<topic>.py` that does `L.SCENES.update(...)` (copy the pattern of scenes_radio.py). Each new topic needs a few custom animated scenes that show the science (e.g. a tyre with air molecules, a light bulb filament heating up).
 2. Aim for ~1,800–2,000 spoken words, 8–10 chapters. TTS, then check `voice.json` duration is > 600 s. If short, add a facts block and splice it in (see examples/long002_extra.json) or extend the script and re-run TTS.
 3. `import scenes_xxx, long as L; L.stills(...)` → check every block; then `L.render('longNNN', 'longNNN/<file>.mp4')` (~6 min).
