@@ -1,0 +1,539 @@
+[
+{
+"v": {
+"type": "title",
+"icon": "bulb",
+"t": "WHO REALLY INVENTED",
+"t2": "THE LIGHT BULB?",
+"sub": "The full story and the science of glowing"
+},
+"text": "Flip a switch, and a room fills with light. It feels so simple that we hardly ever think about it."
+},
+{
+"text": "But for almost all of human history, when the Sun went down, the world went dark."
+},
+{
+"text": "Ask most people who invented the light bulb, and they will give you one name. The real story is far more interesting."
+},
+{
+"text": "Today on Scienxo, we discover the many inventors behind the electric light, the fierce race to make it practical, and the clever science that makes a thin thread glow brighter than a flame.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "1",
+"t": "A WORLD LIT BY FIRE"
+},
+"text": "Chapter one. A world lit by fire.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "darkness"
+},
+"text": "For thousands of years, light at night came from flames. People burned wood, animal fat, and plant oils."
+},
+{
+"text": "Candles were expensive, smoky, and dim. A single candle gives only a tiny fraction of the light of a modern bulb."
+},
+{
+"text": "By the early eighteen hundreds, many big cities began to use gas lighting. Coal gas was piped under the streets and burned in lamps.",
+"cap": "By the early 1800s, many big cities began to use gas lighting. Coal gas was piped under the streets and burned in lamps."
+},
+{
+"text": "Gas light was brighter, but it had serious problems. It produced soot and heat, it used up oxygen in closed rooms, and leaks could cause fires and explosions."
+},
+{
+"v": {
+"type": "facts",
+"head": "THE TROUBLE WITH FLAMES",
+"items": [
+"Dim, flickering light",
+"Smoke and soot on walls",
+"Fire and explosion risk",
+"Used up air in closed rooms"
+]
+},
+"text": "Every flame was a fire risk. Theatres, factories, and homes regularly burned down."
+},
+{
+"text": "And because good light was costly, most people simply went to bed when it got dark."
+},
+{
+"text": "Scientists dreamed of a better kind of light: one with no flame at all. The key would be a new and mysterious force called electricity.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "2",
+"t": "THE FIRST ELECTRIC LIGHTS"
+},
+"text": "Chapter two. The first electric lights.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "arc"
+},
+"text": "In eighteen hundred, Alessandro Volta built the first battery. For the first time, scientists had a steady flow of electric current to experiment with.",
+"cap": "In 1800, Alessandro Volta built the first battery. For the first time, scientists had a steady flow of electric current to experiment with."
+},
+{
+"text": "In England, the chemist Humphry Davy used huge batteries to make an electric spark jump between two sticks of carbon."
+},
+{
+"text": "The spark formed a dazzling, curved bridge of light. Because of its shape, it became known as the arc lamp.",
+"pause": 0.4
+},
+{
+"text": "Arc lamps were later used in lighthouses and to light streets and large public spaces. But they were far too bright, too hot, and too noisy for a living room."
+},
+{
+"v": {
+"type": "timeline",
+"head": "EARLY EXPERIMENTS",
+"items": [
+[
+"1802",
+"Davy heats platinum"
+],
+[
+"1840",
+"De la Rue's platinum coil"
+],
+[
+"1841",
+"First lamp patent, Britain"
+],
+[
+"1860",
+"Swan's carbon paper"
+],
+[
+"1874",
+"Woodward and Evans, Canada"
+]
+]
+},
+"text": "Davy also noticed something else. When current flowed through a thin strip of platinum, the metal glowed. This is called incandescence: light made by heat."
+},
+{
+"text": "In eighteen forty, the British scientist Warren de la Rue put a coil of platinum inside a glass tube with the air pumped out. It worked, but platinum was far too expensive.",
+"cap": "In 1840, the British scientist Warren de la Rue put a coil of platinum inside a glass tube with the air pumped out. It worked, but platinum was far too expensive."
+},
+{
+"text": "In eighteen forty-one, the first patent for an incandescent lamp was granted in Britain.",
+"cap": "In 1841, the first patent for an incandescent lamp was granted in Britain."
+},
+{
+"text": "Over the next decades, dozens of inventors in Britain, Europe, and America tried their own designs.",
+"pause": 0.2
+},
+{
+"text": "In eighteen seventy-four, two Canadians, Henry Woodward and Mathew Evans, patented a lamp with a carbon rod in a glass bulb filled with nitrogen. Edison would later buy their patent.",
+"cap": "In 1874, two Canadians, Henry Woodward and Mathew Evans, patented a lamp with a carbon rod in a glass bulb filled with nitrogen. Edison would later buy their patent.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "3",
+"t": "THE SCIENCE OF GLOWING"
+},
+"text": "Chapter three. The science of glowing.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "filament"
+},
+"text": "So why does a thin wire glow when electricity flows through it?"
+},
+{
+"text": "An electric current is a flow of tiny charged particles called electrons. As they push through a material, they bump into its atoms."
+},
+{
+"text": "These collisions make the atoms vibrate faster and faster. That vibration is heat. Scientists call this opposition to the current resistance."
+},
+{
+"text": "A thin filament has high resistance, so it heats up quickly. As it gets hotter, it starts to give off light."
+},
+{
+"v": {
+"type": "heatcolor"
+},
+"text": "First, it glows a dull red, at about five hundred degrees Celsius.",
+"cap": "First, it glows a dull red, at about 500°C."
+},
+{
+"text": "Hotter still, it turns orange, then yellow."
+},
+{
+"text": "And at more than two thousand degrees, it shines a brilliant, yellowish white. This is the same reason a blacksmith's iron glows, and why the Sun shines.",
+"cap": "And at more than 2,000°C, it shines a brilliant, yellowish white. This is the same reason a blacksmith's iron glows, and why the Sun shines.",
+"pause": 0.4
+},
+{
+"v": {
+"type": "vacuum"
+},
+"text": "But there is a big problem. At these temperatures, almost any material will react with oxygen in the air. In other words, it burns up in seconds."
+},
+{
+"text": "The solution is to seal the filament inside a glass bulb, and remove the oxygen."
+},
+{
+"text": "With no oxygen, the filament cannot burn. It can glow for hundreds, even thousands, of hours."
+},
+{
+"text": "So, to make a practical light bulb, inventors needed three things: a filament that could survive the heat, a very good vacuum, and a cheap, reliable supply of electricity.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "4",
+"t": "JOSEPH SWAN"
+},
+"text": "Chapter four. Joseph Swan.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "person",
+"name": "JOSEPH SWAN",
+"items": [
+"Born 1828, Sunderland, England",
+"Chemist and inventor",
+"Carbon filament lamps from 1850s",
+"Also improved photography"
+]
+},
+"text": "In the north of England, a chemist named Joseph Swan had been working on electric light since the eighteen fifties.",
+"cap": "In the north of England, a chemist named Joseph Swan had been working on electric light since the 1850s."
+},
+{
+"text": "He made filaments from strips of paper, baked until they turned into pure carbon. They glowed, but quickly burned out, because the pumps of the time could not remove enough air."
+},
+{
+"text": "Then, in the eighteen sixties and seventies, much better vacuum pumps were invented. Swan returned to his idea.",
+"cap": "Then, in the 1860s and 1870s, much better vacuum pumps were invented. Swan returned to his idea.",
+"pause": 0.4
+},
+{
+"v": {
+"type": "bigdate",
+"d": "3 FEB 1879",
+"label": "Swan's lamp shines in Newcastle"
+},
+"text": "In December eighteen seventy-eight, he showed a carbon lamp to the Newcastle Chemical Society. It glowed, but failed after a few minutes.",
+"cap": "In December 1878, he showed a carbon lamp to the Newcastle Chemical Society. It glowed, but failed after a few minutes."
+},
+{
+"text": "On the third of February eighteen seventy-nine, he demonstrated a working lamp to an audience of more than seven hundred people in Newcastle.",
+"cap": "On 3 February 1879, he demonstrated a working lamp to an audience of more than 700 people in Newcastle."
+},
+{
+"v": {
+"type": "facts",
+"head": "SWAN'S FIRSTS",
+"items": [
+"His own home, lit around 1880",
+"Cragside: a country house, 1880",
+"Savoy Theatre, London, 1881",
+"Ediswan company, 1883"
+]
+},
+"text": "Swan's own house in Gateshead is often described as the first home lit by electric light bulbs."
+},
+{
+"text": "In eighteen eighty, Cragside, the country house of the engineer William Armstrong, was lit with Swan lamps, powered by water.",
+"cap": "In 1880, Cragside, the country house of the engineer William Armstrong, was lit with Swan lamps, powered by water."
+},
+{
+"text": "And in eighteen eighty-one, the Savoy Theatre in London became one of the first public buildings in the world lit by electricity.",
+"cap": "And in 1881, the Savoy Theatre in London became one of the first public buildings in the world lit by electricity."
+},
+{
+"text": "But across the Atlantic, another inventor was racing towards the same goal.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "5",
+"t": "EDISON'S INVENTION FACTORY"
+},
+"text": "Chapter five. Edison's invention factory.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "person",
+"name": "THOMAS EDISON",
+"items": [
+"Born 1847, Ohio, USA",
+"Ran a large research laboratory",
+"Menlo Park, New Jersey",
+"Over 1,000 US patents"
+]
+},
+"text": "Thomas Edison was already famous for inventing the phonograph, a machine that could record and play back sound."
+},
+{
+"text": "At Menlo Park, in New Jersey, he had built one of the world's first industrial research laboratories, with a team of skilled assistants."
+},
+{
+"text": "In eighteen seventy-eight, Edison announced that he would solve electric lighting. It turned out to be much harder than he expected.",
+"cap": "In 1878, Edison announced that he would solve electric lighting. It turned out to be much harder than he expected.",
+"pause": 0.4
+},
+{
+"v": {
+"type": "materials"
+},
+"text": "His team tested platinum and other metals, and then a huge range of carbon materials: paper, cotton thread, fishing line, wood, cork, and many more."
+},
+{
+"text": "In October eighteen seventy-nine, a lamp with a carbonized cotton thread glowed for more than thirteen hours.",
+"cap": "In October 1879, a lamp with a carbonized cotton thread glowed for more than 13 hours."
+},
+{
+"text": "Edison filed his patent for an improved electric lamp in November eighteen seventy-nine, and it was granted in January eighteen eighty.",
+"cap": "Edison filed his patent for an improved electric lamp in November 1879, and it was granted in January 1880."
+},
+{
+"text": "On New Year's Eve, crowds came by train to Menlo Park to see the streets and buildings glowing with his lamps.",
+"pause": 0.4
+},
+{
+"text": "Later, his team found that carbonized bamboo could last more than twelve hundred hours. Edison lamps used bamboo filaments for about ten years.",
+"cap": "Later, his team found that carbonized bamboo could last more than 1,200 hours. Edison lamps used bamboo filaments for about ten years."
+},
+{
+"text": "Many people helped improve these lamps. One of them, the inventor Lewis Latimer, developed a better way to make carbon filaments in the early eighteen eighties.",
+"cap": "Many people helped improve these lamps. One of them, the inventor Lewis Latimer, developed a better way to make carbon filaments in the early 1880s.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "6",
+"t": "LIGHTING UP THE CITY"
+},
+"text": "Chapter six. Lighting up the city.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "grid"
+},
+"text": "Edison understood something very important. A light bulb is useless without electricity to power it."
+},
+{
+"text": "So he designed a whole system: generators, underground cables, switches, fuses, meters, and of course, the lamps."
+},
+{
+"text": "On the fourth of September eighteen eighty-two, his Pearl Street Station in New York began supplying electricity to customers in Lower Manhattan.",
+"cap": "On 4 September 1882, his Pearl Street Station in New York began supplying electricity to customers in Lower Manhattan."
+},
+{
+"text": "Earlier that year, Edison had also opened a power station in London, at Hoe-burn Viaduct.",
+"pause": 0.4,
+"cap": "Earlier that year, Edison had also opened a power station in London, at Holborn Viaduct."
+},
+{
+"v": {
+"type": "rivals"
+},
+"text": "In Britain, Swan and Edison now faced each other in a patent fight. Instead of a long court battle, they joined forces."
+},
+{
+"text": "In eighteen eighty-three, they formed the Edison and Swan United Electric Light Company, often called Edi-Swan.",
+"cap": "In 1883, they formed the Edison and Swan United Electric Light Company, often called Ediswan."
+},
+{
+"text": "So, who really invented the light bulb? Historians usually say that no single person did."
+},
+{
+"text": "Swan and Edison are both credited with making the first practical carbon filament lamps, building on decades of work by others. And Edison's great achievement was the complete electric system that brought light into homes.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "7",
+"t": "THE TUNGSTEN REVOLUTION"
+},
+"text": "Chapter seven. The tungsten revolution.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "tungsten"
+},
+"text": "Carbon filaments had a weakness. Slowly, the carbon evaporated, leaving a dark coating inside the glass. The bulbs grew dimmer, and eventually broke."
+},
+{
+"text": "Engineers searched for a better material, and they found tungsten. It has the highest melting point of any metal: about three thousand four hundred degrees Celsius.",
+"cap": "Engineers searched for a better material, and they found tungsten. It has the highest melting point of any metal: about 3,400°C."
+},
+{
+"text": "In nineteen oh four, two Hungarian-Croatian inventors, Alexander Just and Fran-yo Hanaman, patented a tungsten filament lamp. But their filaments were brittle and broke easily.",
+"cap": "In 1904, two Hungarian-Croatian inventors, Alexander Just and Franjo Hanaman, patented a tungsten filament lamp. But their filaments were brittle and broke easily."
+},
+{
+"text": "Around nineteen ten, William Coolidge at General Electric found a way to make tungsten into a strong, flexible wire.",
+"cap": "Around 1910, William Coolidge at General Electric found a way to make tungsten into a strong, flexible wire.",
+"pause": 0.4
+},
+{
+"v": {
+"type": "facts",
+"head": "A BETTER BULB",
+"items": [
+"Tungsten: survives intense heat",
+"Coiled filament: keeps heat in",
+"Argon gas: slows evaporation",
+"Frosted glass: softer light"
+]
+},
+"text": "Then, around nineteen thirteen, Irving Langmuir found that filling the bulb with an unreactive gas, such as argon, slowed down the evaporation of the filament.",
+"cap": "Then, around 1913, Irving Langmuir found that filling the bulb with an unreactive gas, such as argon, slowed down the evaporation of the filament."
+},
+{
+"text": "Winding the filament into a tight coil also helped, because it kept the heat concentrated."
+},
+{
+"text": "These tungsten bulbs were brighter, longer lasting, and much cheaper to run. For most of the twentieth century, this was the light bulb in almost every home on Earth.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "8",
+"t": "THE LED AGE"
+},
+"text": "Chapter eight. The L E D age.",
+"cap": "Chapter eight. The LED age.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "efficiency"
+},
+"text": "The classic bulb has one big weakness. Most of the energy it uses becomes heat, not light."
+},
+{
+"text": "Roughly ninety percent of the electricity in an old incandescent bulb is turned into heat. That is why they are too hot to touch.",
+"cap": "Roughly 90% of the electricity in an old incandescent bulb is turned into heat. That is why they are too hot to touch."
+},
+{
+"text": "Fluorescent tubes, which became popular from the nineteen thirties, were more efficient, but the biggest change came from a tiny electronic device.",
+"cap": "Fluorescent tubes, which became popular from the 1930s, were more efficient, but the biggest change came from a tiny electronic device.",
+"pause": 0.4
+},
+{
+"v": {
+"type": "led"
+},
+"text": "An L E D, or light-emitting diode, makes light in a completely different way. It doesn't need to get hot at all.",
+"cap": "An LED, or light-emitting diode, makes light in a completely different way. It doesn't need to get hot at all."
+},
+{
+"text": "Inside, electrons cross a junction between two special materials. When an electron drops into a lower energy state, it releases its extra energy as a tiny packet of light, called a photon."
+},
+{
+"text": "In nineteen sixty-two, Nick Hollon-yak at General Electric made the first practical visible L E D. It glowed red.",
+"cap": "In 1962, Nick Holonyak at General Electric made the first practical visible LED. It glowed red."
+},
+{
+"text": "For decades, nobody could make a bright blue L E D. Without blue, there could be no white light.",
+"cap": "For decades, nobody could make a bright blue LED. Without blue, there could be no white light."
+},
+{
+"text": "In the early nineteen nineties, Japanese scientists Isamu Ah-kah-sah-kee, Hiroshi Amano, and Shuji Nah-kah-moo-rah succeeded. They won the Nobel Prize in Physics in twenty fourteen.",
+"cap": "In the early 1990s, Japanese scientists Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura succeeded. They won the Nobel Prize in Physics in 2014.",
+"pause": 0.4
+},
+{
+"v": {
+"type": "count",
+"n": "75% LESS ENERGY",
+"label": "LED bulbs compared with old incandescent bulbs"
+},
+"text": "Today, a typical L E D bulb uses at least seventy-five percent less energy than an incandescent bulb, and can last up to twenty-five times longer.",
+"cap": "Today, a typical LED bulb uses at least 75% less energy than an incandescent bulb, and can last up to 25 times longer."
+},
+{
+"text": "Because of this, many countries have phased out the old glowing-filament bulbs."
+},
+{
+"text": "The light bulb has changed again, but its purpose is the same: to push back the darkness.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "chapter",
+"n": "9",
+"t": "BRIGHT FACTS"
+},
+"text": "Chapter nine. Bright facts.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "centennial"
+},
+"text": "In a fire station in Livermore, California, there is a hand-made bulb that has been glowing almost continuously since nineteen oh one. It is known as the Centennial Light.",
+"cap": "In a fire station in Livermore, California, there is a hand-made bulb that has been glowing almost continuously since 1901. It is known as the Centennial Light."
+},
+{
+"text": "It is very dim, and it has rarely been switched off. That is one reason it has survived for so long."
+},
+{
+"text": "Electric light changed how we live. Factories could work through the night, streets became safer, and people could read, study, and meet long after sunset."
+},
+{
+"text": "Even our language changed. Today, when someone has a great idea, we draw a glowing light bulb above their head.",
+"pause": 0.4
+},
+{
+"v": {
+"type": "facts",
+"head": "REMEMBER THIS",
+"items": [
+"Many inventors, over 80 years",
+"Swan and Edison: carbon lamps, 1879",
+"Tungsten and argon: brighter bulbs",
+"LEDs: light without the heat"
+]
+},
+"text": "So, let's remember the big ideas."
+},
+{
+"text": "The light bulb was not invented by one person. Davy, de la Rue, Swan, Edison, and many others each added a piece of the puzzle."
+},
+{
+"text": "Swan and Edison made the first practical carbon filament lamps in eighteen seventy-nine, and Edison built the system to power them.",
+"cap": "Swan and Edison made the first practical carbon filament lamps in 1879, and Edison built the system to power them."
+},
+{
+"text": "A filament glows because resistance turns electrical energy into heat, and an L E D glows by releasing photons, with far less waste.",
+"cap": "A filament glows because resistance turns electrical energy into heat, and an LED glows by releasing photons, with far less waste.",
+"pause": 0.6
+},
+{
+"v": {
+"type": "end",
+"next": "The Airplane"
+},
+"text": "If you enjoyed this story, follow Scienxo for a new science video every day, and share it with a friend who loves science!"
+},
+{
+"text": "Tomorrow, we discover how two brothers made twelve seconds of history: the invention of the airplane. See you then!",
+"cap": "Tomorrow, we discover how two brothers made 12 seconds of history: the invention of the airplane. See you then!"
+}
+]

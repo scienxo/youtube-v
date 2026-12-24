@@ -1,0 +1,14 @@
+[
+{"scene":"hook","text":"For most of human history, night meant darkness. Candles, oil lamps and gas flames were all we had.","pause":0.3},
+{"scene":"hook","text":"Then came a small glass bulb that could glow, safely, for hours.","pause":0.45},
+{"scene":"many","text":"So who invented it? The honest answer is: many people.","pause":0.2},
+{"scene":"many","text":"Inventors worked on electric light for nearly eighty years before it became practical.","pause":0.4},
+{"scene":"swan","text":"In England, Joseph Swan showed a working carbon-filament lamp in Newcastle in early eighteen seventy-nine.","cap":"In England, Joseph Swan showed a working carbon-filament lamp in Newcastle in early 1879.","pause":0.3},
+{"scene":"edison","text":"In America, Thomas Edison's team tested material after material. In October eighteen seventy-nine, a carbon thread glowed for more than thirteen hours.","cap":"In America, Thomas Edison's team tested material after material. In October 1879, a carbon thread glowed for more than 13 hours."},
+{"scene":"edison","text":"Later, carbonized bamboo lasted over twelve hundred hours.","cap":"Later, carbonized bamboo lasted over 1,200 hours.","pause":0.4},
+{"scene":"how","text":"So how does it work? Electricity is forced through a very thin filament."},
+{"scene":"how","text":"The filament resists the current, heats up to more than two thousand degrees Celsius, and glows white hot.","cap":"The filament resists the current, heats up to more than 2,000°C, and glows white hot."},
+{"scene":"how","text":"The glass keeps oxygen out, so the filament doesn't simply burn away.","pause":0.4},
+{"scene":"today","text":"Today, LED bulbs use at least seventy-five percent less energy. But it all began with a glowing thread.","cap":"Today, LED bulbs use at least 75% less energy. But it all began with a glowing thread.","pause":0.45},
+{"scene":"end","text":"Follow Scienxo for more amazing inventions, and share this with a friend who loves science!"}
+]
