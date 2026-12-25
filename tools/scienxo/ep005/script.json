@@ -1,0 +1,13 @@
+[
+{"scene":"hook","text":"On a cold, windy morning in December nineteen oh three, a fragile machine of wood and cloth lifted off the sand in North Carolina.","cap":"On a cold, windy morning in December 1903, a fragile machine of wood and cloth lifted off the sand in North Carolina."},
+{"scene":"hook","text":"It flew for just twelve seconds. But those twelve seconds changed how the whole world travels.","cap":"It flew for just 12 seconds. But those 12 seconds changed how the whole world travels.","pause":0.4},
+{"scene":"bikes","text":"The pilots were two brothers from Dayton, Ohio: Wilbur and Orville Wright, who ran a bicycle shop."},
+{"scene":"bikes","text":"Gliders could already soar. The real problem was control. Like a bicycle, an airplane had to be balanced by its pilot.","pause":0.4},
+{"scene":"wings","text":"So they built a small wind tunnel and tested well over a hundred model wings."},
+{"scene":"wings","text":"Then they learned to twist the wing tips, so the pilot could roll left or right. They called it wing warping.","pause":0.4},
+{"scene":"flight","text":"On December seventeenth, Orville lay flat on the lower wing, and the Flyer rose into the wind.","cap":"On December 17th, Orville lay flat on the lower wing, and the Flyer rose into the wind."},
+{"scene":"flight","text":"It covered about one hundred and twenty feet. Later that day, Wilbur flew eight hundred and fifty-two feet in fifty-nine seconds.","cap":"It covered about 120 feet. Later that day, Wilbur flew 852 feet in 59 seconds.","pause":0.4},
+{"scene":"lift","text":"How does it fly? The wings are tilted and curved to push air downward. The air pushes back, lifting the plane, while propellers pull it forward.","pause":0.4},
+{"scene":"today","text":"Just sixty-six years later, astronauts landed on the Moon, carrying a small piece of that first Flyer with them.","cap":"Just 66 years later, astronauts landed on the Moon, carrying a small piece of that first Flyer with them.","pause":0.4},
+{"scene":"end","text":"Follow Scienxo for more amazing inventions, and share this with a friend who loves science!"}
+]
