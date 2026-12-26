@@ -1,0 +1,12 @@
+[
+{"scene":"hook","text":"Every year, people take around two trillion photos. But the very first photograph took hours to make.","cap":"Every year, people take around 2 trillion photos. But the very first photograph took hours to make."},
+{"scene":"obscura","text":"It began with a trick of light. Let light into a dark room through a tiny hole, and an upside-down image of the world outside appears on the wall."},
+{"scene":"obscura","text":"This is a camera obscura.","pause":0.35},
+{"scene":"niepce","text":"Around eighteen twenty-six, Nee-say-for Nee-eps coated a metal plate with asphalt that hardens in sunlight, and left it in a camera for hours.","cap":"Around 1826, Nicéphore Niépce coated a metal plate with asphalt that hardens in sunlight, and left it in a camera for hours."},
+{"scene":"niepce","text":"The result: the oldest surviving camera photograph.","pause":0.35},
+{"scene":"daguerre","text":"In eighteen thirty-nine, Louis Dah-gair revealed sharp, mirror-like pictures. Portraits were possible, if you sat very still.","cap":"In 1839, Louis Daguerre revealed sharp, mirror-like pictures. Portraits were possible, if you sat very still.","pause":0.35},
+{"scene":"kodak","text":"In eighteen eighty-eight, the Kodak camera came loaded with film for one hundred pictures. You press the button, we do the rest.","cap":"In 1888, the Kodak camera came loaded with film for 100 pictures. \"You press the button, we do the rest.\"","pause":0.35},
+{"scene":"digital","text":"In nineteen seventy-five, Kodak engineer Steven Sasson built the first digital camera. It took twenty-three seconds to save one tiny picture.","cap":"In 1975, Kodak engineer Steven Sasson built the first digital camera. It took 23 seconds to save one tiny picture.","pause":0.35},
+{"scene":"today","text":"Today, millions of tiny sensors in your phone turn light into a photo in a split second.","pause":0.35},
+{"scene":"end","text":"Follow Scienxo for more amazing inventions, and share this with a friend who loves taking photos!"}
+]

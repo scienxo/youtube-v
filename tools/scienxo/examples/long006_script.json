@@ -1,0 +1,571 @@
+[
+ {
+  "v": {
+   "type": "title",
+   "icon": "camera",
+   "t": "THE CAMERA",
+   "t2": "FROM DARK ROOMS TO SMARTPHONES",
+   "sub": "The full story and the science of photography"
+  },
+  "text": "Right now, you probably have a camera within arm's reach. With one tap, you can freeze a moment forever, and share it with the world in seconds."
+ },
+ {
+  "text": "But for most of human history, there was no way to keep an image. Once the light changed, the picture was gone."
+ },
+ {
+  "text": "So how did people finally learn to catch light, and keep it?"
+ },
+ {
+  "text": "Today on Scienxo: the story of the camera, from dark rooms and poisonous chemicals to the sensor in your phone, and the science of how every camera works.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "1",
+   "t": "A ROOM MADE OF DARKNESS"
+  },
+  "text": "Chapter one. A room made of darkness.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "obscura"
+  },
+  "text": "Imagine sitting in a completely dark room on a sunny day. There is just one tiny hole in the wall."
+ },
+ {
+  "text": "Light from outside streams through it, and on the opposite wall a picture appears: trees, buildings, even people walking by, in full colour."
+ },
+ {
+  "text": "But the picture is upside down, and flipped from left to right."
+ },
+ {
+  "text": "That is because light travels in straight lines. Light from the top of a tree passes through the hole and continues down to the bottom of the wall, while light from the bottom ends up at the top. The rays cross at the hole.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "alhazen"
+  },
+  "text": "People noticed this effect long ago. More than two thousand years ago, the Chinese philosopher Mozi described an upside-down image formed through a small hole.",
+  "cap": "People noticed this effect long ago. More than 2,000 years ago, the Chinese philosopher Mozi described an upside-down image formed through a small hole."
+ },
+ {
+  "text": "Around the year one thousand, the Arab scholar Ibn al-Haytham, working in Cairo, studied it carefully. He placed several candles outside a dark room, and each candle made its own spot of light on the wall.",
+  "cap": "Around the year 1000, the Arab scholar Ibn al-Haytham, working in Cairo, studied it carefully. He placed several candles outside a dark room, and each candle made its own spot of light on the wall."
+ },
+ {
+  "text": "When he covered one candle, its spot disappeared. Light travels in straight lines, from each object, through the hole. His Book of Optics changed how scientists understood vision.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "artist"
+  },
+  "text": "By the sixteenth century, people had added a glass lens to the hole. A lens gathers much more light than a pinhole, so the image became brighter and sharper.",
+  "cap": "By the 16th century, people had added a glass lens to the hole. A lens gathers much more light than a pinhole, so the image became brighter and sharper."
+ },
+ {
+  "text": "Later, the camera obscura shrank into a portable wooden box, with a mirror inside that reflected the image up onto a sheet of glass."
+ },
+ {
+  "text": "Artists used these boxes to trace scenes in perfect perspective. But nobody knew how to keep the picture.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "2",
+   "t": "CAPTURING LIGHT WITH CHEMISTRY"
+  },
+  "text": "Chapter two. Capturing light with chemistry.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "silver"
+  },
+  "text": "The answer would come from chemistry. In the early seventeen hundreds, a German professor noticed that a mixture containing silver salts turned dark where sunlight fell on it.",
+  "cap": "The answer would come from chemistry. In the early 1700s, a German professor noticed that a mixture containing silver salts turned dark where sunlight fell on it."
+ },
+ {
+  "text": "Light carries energy. When it strikes certain silver compounds, it breaks them apart, leaving tiny specks of dark, metallic silver behind."
+ },
+ {
+  "text": "Around eighteen hundred, the English experimenter Thomas Wedgwood used this effect to make silhouettes of leaves on paper and leather coated with silver salts.",
+  "cap": "Around 1800, the English experimenter Thomas Wedgwood used this effect to make silhouettes of leaves on paper and leather coated with silver salts.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "THE BIG PROBLEM",
+   "items": [
+    "The pictures could not be fixed",
+    "More light kept darkening them",
+    "Viewed only briefly by candlelight",
+    "In the end, they turned black"
+   ]
+  },
+  "text": "But there was a big problem. His pictures could not be fixed."
+ },
+ {
+  "text": "Any light kept darkening the silver, so they could only be viewed briefly by candlelight, before turning completely black.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "3",
+   "t": "THE FIRST PHOTOGRAPH"
+  },
+  "text": "Chapter three. The first photograph.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "person",
+   "name": "NICÉPHORE NIÉPCE",
+   "items": [
+    "Born 1765, France",
+    "Inventor and experimenter",
+    "Created heliography",
+    "Later partnered with Daguerre"
+   ]
+  },
+  "text": "The first person to solve this problem was a French inventor named Nee-say-for Nee-eps.",
+  "cap": "The first person to solve this problem was a French inventor named Nicéphore Niépce."
+ },
+ {
+  "text": "He wanted to copy images using light alone."
+ },
+ {
+  "text": "He called his process heliography, which means sun drawing.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "heliograph"
+  },
+  "text": "Nee-eps used a substance called bitumen of Judea, a kind of natural asphalt. He dissolved it and spread a thin layer onto a polished pewter plate.",
+  "cap": "Niépce used a substance called bitumen of Judea, a kind of natural asphalt. He dissolved it and spread a thin layer onto a polished pewter plate."
+ },
+ {
+  "text": "Where light struck the bitumen, it slowly hardened. Where the plate stayed dark, the bitumen remained soft."
+ },
+ {
+  "text": "Then he washed the plate with oil of lavender. The soft parts dissolved away, and the hardened parts stayed behind."
+ },
+ {
+  "text": "What was left was a permanent image that light could no longer destroy.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "legras"
+  },
+  "text": "Around eighteen twenty-six or eighteen twenty-seven, he placed a plate inside a camera, pointed it out of an upstairs window at his family estate, Luh Grah, and waited.",
+  "cap": "Around 1826 or 1827, he placed a plate inside a camera, pointed it out of an upstairs window at his family estate, Le Gras, and waited."
+ },
+ {
+  "text": "The exposure took at least eight hours, and some researchers think it may have taken several days. That may be why sunlight seems to fall on both sides of the buildings.",
+  "cap": "The exposure took at least 8 hours, and some researchers think it may have taken several days. That may be why sunlight seems to fall on both sides of the buildings."
+ },
+ {
+  "text": "The result is a blurry view of rooftops, a tower, and a tree. It is the oldest surviving photograph taken with a camera, now kept at the University of Texas at Austin.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "4",
+   "t": "A MIRROR WITH A MEMORY"
+  },
+  "text": "Chapter four. A mirror with a memory.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "person",
+   "name": "LOUIS DAGUERRE",
+   "items": [
+    "Born 1787, France",
+    "Painter of theatre scenery",
+    "Created the Diorama show",
+    "Partner of Niépce from 1829"
+   ]
+  },
+  "text": "Meanwhile in Paris, Louis Dah-gair was a successful artist who painted huge, realistic scenery for a popular show called the Diorama.",
+  "cap": "Meanwhile in Paris, Louis Daguerre was a successful artist who painted huge, realistic scenery for a popular show called the Diorama."
+ },
+ {
+  "text": "He also dreamed of capturing images with light. In eighteen twenty-nine, he and Nee-eps became partners. Nee-eps died just four years later, but Dah-gair kept working.",
+  "cap": "He also dreamed of capturing images with light. In 1829, he and Niépce became partners. Niépce died just four years later, but Daguerre kept working.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "dprocess"
+  },
+  "text": "His method used a copper plate coated with a thin, mirror-like layer of silver. First, he exposed the silver to iodine fumes, which made it sensitive to light."
+ },
+ {
+  "text": "Then he placed it in the camera. After a few minutes, there was still no visible picture. But an invisible, hidden image had already formed. This is called a latent image."
+ },
+ {
+  "text": "Dah-gair discovered that warm mercury vapour could make this hidden image appear. Mercury is poisonous, but it worked.",
+  "cap": "Daguerre discovered that warm mercury vapour could make this hidden image appear. Mercury is poisonous, but it worked."
+ },
+ {
+  "text": "Finally, he washed the plate in a salt solution to fix the image, so it would no longer react to light.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "bigdate",
+   "d": "1839",
+   "label": "The daguerreotype is announced"
+  },
+  "text": "In January eighteen thirty-nine, the invention was announced in Paris. That August, the French government revealed the details and gave the process to the world.",
+  "cap": "In January 1839, the invention was announced in Paris. That August, the French government revealed the details and gave the process to the world."
+ },
+ {
+  "text": "The dah-gair-oh-type was born. The American writer Oliver Wendell Holmes later called it a mirror with a memory.",
+  "cap": "The daguerreotype was born. The American writer Oliver Wendell Holmes later called it a mirror with a memory.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "boulevard"
+  },
+  "text": "One of Dah-gair's photographs, taken in eighteen thirty-eight, shows a busy street in Paris, the Boo-luh-var doo Tom-pluh. Yet the street looks empty.",
+  "cap": "One of Daguerre's photographs, taken in 1838, shows a busy street in Paris, the Boulevard du Temple. Yet the street looks empty."
+ },
+ {
+  "text": "The exposure lasted several minutes, so moving carriages and walking people left no trace."
+ },
+ {
+  "text": "But on the pavement, one man stood still long enough to have his boots polished. He is probably the first person ever captured in a photograph.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "portrait"
+  },
+  "text": "Soon, portrait studios opened everywhere. Sitters had to stay perfectly still, often with a hidden metal stand holding their head in place."
+ },
+ {
+  "text": "And each dah-gair-oh-type was unique. There was no way to make copies.",
+  "cap": "And each daguerreotype was unique. There was no way to make copies.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "5",
+   "t": "NEGATIVES AND POSITIVES"
+  },
+  "text": "Chapter five. Negatives and positives.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "person",
+   "name": "WILLIAM HENRY FOX TALBOT",
+   "items": [
+    "Born 1800, England",
+    "Scientist and mathematician",
+    "Home: Lacock Abbey",
+    "Invented the calotype"
+   ]
+  },
+  "text": "In England, a scientist named William Henry Fox Talbot was working on his own method at the same time."
+ },
+ {
+  "text": "In eighteen thirty-five, he made a small picture of a window at his home, Lay-cock Abbey. It is the oldest surviving camera negative.",
+  "cap": "In 1835, he made a small picture of a window at his home, Lacock Abbey. It is the oldest surviving camera negative.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "negpos"
+  },
+  "text": "Talbot used paper soaked in silver salts. In his picture, the bright areas came out dark, and the dark areas came out light. This is a negative."
+ },
+ {
+  "text": "Then came the clever part. By shining light through the negative onto another sheet of sensitive paper, he could flip the tones back again, making a positive print."
+ },
+ {
+  "text": "And from one negative, he could make as many prints as he liked. His improved process, the calotype, was patented in eighteen forty-one. Negatives and prints became the heart of photography for the next hundred and fifty years.",
+  "cap": "And from one negative, he could make as many prints as he liked. His improved process, the calotype, was patented in 1841. Negatives and prints became the heart of photography for the next 150 years.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "6",
+   "t": "A CAMERA FOR EVERYONE"
+  },
+  "text": "Chapter six. A camera for everyone.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "timeline",
+   "head": "FASTER AND EASIER",
+   "items": [
+    [
+     "1851",
+     "Wet collodion glass plates"
+    ],
+    [
+     "1871",
+     "Gelatin dry plates"
+    ],
+    [
+     "1888",
+     "The Kodak camera"
+    ],
+    [
+     "1900",
+     "The $1 Brownie"
+    ],
+    [
+     "1925",
+     "The 35 mm Leica"
+    ]
+   ]
+  },
+  "text": "In eighteen fifty-one, Frederick Scott Archer introduced the wet collodion process, using glass plates. Exposures dropped to seconds, but each plate had to be used while still wet.",
+  "cap": "In 1851, Frederick Scott Archer introduced the wet collodion process, using glass plates. Exposures dropped to seconds, but each plate had to be used while still wet."
+ },
+ {
+  "text": "In eighteen seventy-one, Richard Leach Maddox suggested gelatin dry plates, which could be made in advance. Exposures shrank to a fraction of a second.",
+  "cap": "In 1871, Richard Leach Maddox suggested gelatin dry plates, which could be made in advance. Exposures shrank to a fraction of a second."
+ },
+ {
+  "text": "Then came George Eastman, a former bank clerk from Rochester, New York. In eighteen eighty-eight, he launched the Kodak camera.",
+  "cap": "Then came George Eastman, a former bank clerk from Rochester, New York. In 1888, he launched the Kodak camera."
+ },
+ {
+  "text": "In nineteen hundred, Kodak's Brownie camera cost just one dollar. Even children could now take photographs.",
+  "cap": "In 1900, Kodak's Brownie camera cost just one dollar. Even children could now take photographs."
+ },
+ {
+  "text": "And in nineteen twenty-five, the German Lie-kah camera made small thirty-five millimetre film popular, a format that would dominate photography for decades.",
+  "cap": "And in 1925, the German Leica camera made small 35 mm film popular, a format that would dominate photography for decades.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "kodak"
+  },
+  "text": "The first Kodak was a simple box camera, loaded at the factory with a roll of film for one hundred round pictures. It cost twenty-five dollars.",
+  "cap": "The first Kodak was a simple box camera, loaded at the factory with a roll of film for 100 round pictures. It cost $25."
+ },
+ {
+  "text": "When the film was finished, you mailed the whole camera back to the company. Kodak printed your photos, reloaded the camera, and sent it back."
+ },
+ {
+  "text": "The slogan said it all: you press the button, we do the rest. For the first time, anyone could be a photographer.",
+  "cap": "The slogan said it all: \"You press the button, we do the rest.\" For the first time, anyone could be a photographer.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "7",
+   "t": "THE WORLD IN COLOUR"
+  },
+  "text": "Chapter seven. The world in colour.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "rgb"
+  },
+  "text": "Early photographs were black and white, or brown, or silver. Capturing colour was a much harder problem."
+ },
+ {
+  "text": "In eighteen sixty-one, the Scottish physicist James Clerk Maxwell showed how it could be done. The photographer Thomas Sutton took three black and white pictures of a tartan ribbon, through red, green and blue filters.",
+  "cap": "In 1861, the Scottish physicist James Clerk Maxwell showed how it could be done. The photographer Thomas Sutton took three black-and-white pictures of a tartan ribbon, through red, green and blue filters."
+ },
+ {
+  "text": "When the three images were projected on top of each other, through the same coloured filters, the ribbon appeared in colour."
+ },
+ {
+  "text": "This works because our eyes have three kinds of colour-sensing cells. Mix red, green and blue light in the right amounts, and you can make most of the colours we can see. Colour film followed, with Kodachrome arriving in nineteen thirty-five.",
+  "cap": "This works because our eyes have three kinds of colour-sensing cells. Mix red, green and blue light in the right amounts, and you can make most of the colours we can see. Colour film followed, with Kodachrome arriving in 1935.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "8",
+   "t": "HOW A CAMERA WORKS"
+  },
+  "text": "Chapter eight. How a camera works.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "lens"
+  },
+  "text": "Every camera, from a wooden box to a smartphone, works on the same basic idea: a lens forms an image, and something records it."
+ },
+ {
+  "text": "Light slows down when it enters glass, and bends. A curved lens bends the light from each point of a scene so that it meets again at a single point behind the lens."
+ },
+ {
+  "text": "When those points land exactly on the film or sensor, the picture is sharp. Focusing a camera simply means moving the lens a little closer or further away.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "aperture"
+  },
+  "text": "Inside the lens is the aperture, an adjustable opening made of thin metal blades."
+ },
+ {
+  "text": "A wide aperture lets in lots of light and gives a softly blurred background. A small aperture lets in less light, but keeps more of the scene in focus."
+ },
+ {
+  "text": "Then there is the shutter. It opens for a set amount of time, from several seconds at night, to one four-thousandth of a second or less, fast enough to freeze a hummingbird's wings.",
+  "cap": "Then there is the shutter. It opens for a set amount of time, from several seconds at night, to 1/4000 of a second or less, fast enough to freeze a hummingbird's wings.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "eye"
+  },
+  "text": "If this sounds familiar, it is because your eye works in a similar way."
+ },
+ {
+  "text": "The cornea and lens focus the light. The iris, the coloured part of your eye, is your aperture. It gets smaller in bright light and wider in the dark."
+ },
+ {
+  "text": "And the retina at the back is your sensor. The image formed there is actually upside down, just like in a camera obscura. Your brain turns it the right way up.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "9",
+   "t": "GOING DIGITAL"
+  },
+  "text": "Chapter nine. Going digital.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "ccd"
+  },
+  "text": "In nineteen sixty-nine, at Bell Labs in the United States, Willard Boyle and George Smith invented the charge-coupled device, or C C D.",
+  "cap": "In 1969, at Bell Labs in the United States, Willard Boyle and George Smith invented the charge-coupled device, or CCD."
+ },
+ {
+  "text": "It is a chip covered in tiny light-sensitive squares. When particles of light, called photons, hit a square, they knock electrons free."
+ },
+ {
+  "text": "The brighter the light, the more electrons collect. The chip then reads out the charge from every square, and turns it into a number."
+ },
+ {
+  "text": "Forty years later, in two thousand and nine, Boyle and Smith shared the Nobel Prize in Physics for this invention.",
+  "cap": "Forty years later, in 2009, Boyle and Smith shared the Nobel Prize in Physics for this invention.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "sasson"
+  },
+  "text": "In nineteen seventy-five, a young Kodak engineer named Steven Sasson used a C C D to build the first digital camera.",
+  "cap": "In 1975, a young Kodak engineer named Steven Sasson used a CCD to build the first digital camera."
+ },
+ {
+  "text": "It was about the size of a toaster, and weighed around eight pounds, or three point six kilograms.",
+  "cap": "It was about the size of a toaster, and weighed around 8 pounds, or 3.6 kilograms."
+ },
+ {
+  "text": "It captured black and white images of just one hundred by one hundred pixels, ten thousand pixels in total, and it needed twenty-three seconds to record each one onto a cassette tape.",
+  "cap": "It captured black-and-white images of just 100 by 100 pixels, 10,000 pixels in total, and it needed 23 seconds to record each one onto a cassette tape."
+ },
+ {
+  "text": "Pictures were viewed on a television screen. It was only a prototype, but the idea would change everything.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "bayer"
+  },
+  "text": "But a sensor only measures brightness, not colour. In nineteen seventy-six, another Kodak scientist, Bryce Bayer, patented a clever solution.",
+  "cap": "But a sensor only measures brightness, not colour. In 1976, another Kodak scientist, Bryce Bayer, patented a clever solution."
+ },
+ {
+  "text": "He covered the sensor with a mosaic of tiny red, green and blue filters. Half of them are green, because our eyes are most sensitive to green light."
+ },
+ {
+  "text": "The camera then works out the full colour of every pixel from its neighbours. Almost every digital camera, including the one in your phone, still uses this idea.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "10",
+   "t": "CAMERAS TODAY AND BEYOND"
+  },
+  "text": "Chapter ten. Cameras today and beyond.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "phonecam"
+  },
+  "text": "Around the year two thousand, the first camera phones went on sale in Japan. Today, a phone sensor can have tens of millions of pixels, each about one thousandth of a millimetre wide.",
+  "cap": "Around the year 2000, the first camera phones went on sale in Japan. Today, a phone sensor can have tens of millions of pixels, each about one thousandth of a millimetre wide."
+ },
+ {
+  "text": "Because the lens and sensor are so small, phones use computing power. Press the button, and the phone often captures a quick burst of frames and combines them, reducing noise and recovering detail."
+ },
+ {
+  "text": "This is called computational photography, and it is why a small phone can take surprisingly good pictures at night.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "space"
+  },
+  "text": "Cameras also help us explore. Pill-sized cameras can travel through the human digestive system, taking pictures as they go."
+ },
+ {
+  "text": "And the James Webb Space Telescope, with its giant golden mirror, uses infrared cameras to photograph galaxies whose light has travelled for more than thirteen billion years.",
+  "cap": "And the James Webb Space Telescope, with its giant golden mirror, uses infrared cameras to photograph galaxies whose light has travelled for more than 13 billion years."
+ },
+ {
+  "text": "From a tiny hole in a dark room, to cameras that look back almost to the beginning of time.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "count",
+   "n": "2 TRILLION",
+   "label": "photos taken every year"
+  },
+  "text": "Today, people take around two trillion photographs every year, and almost all of them are taken with phones.",
+  "cap": "Today, people take around 2 trillion photographs every year, and almost all of them are taken with phones."
+ },
+ {
+  "text": "And every single one still relies on the same simple idea: catching light, and keeping it.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "end",
+   "next": "The Refrigerator"
+  },
+  "text": "Thank you for watching Scienxo. If you enjoyed this story, please share it with a friend who loves photography, and follow the channel for a new science video every day."
+ },
+ {
+  "text": "Tomorrow: how we learned to make cold. The story of the refrigerator. See you there!"
+ }
+]
