@@ -1,0 +1,12 @@
+[
+{"scene":"hook","text":"Your fridge doesn't actually make cold. It moves heat. And learning that trick took humans thousands of years.","pause":0.35},
+{"scene":"old","text":"For centuries, people stored winter ice in deep pits and thick-walled ice houses, like the domed yakh-chahls of ancient Persia, to keep food cool.","cap":"For centuries, people stored winter ice in deep pits and thick-walled ice houses, like the domed yakhchals of ancient Persia, to keep food cool.","pause":0.35},
+{"scene":"cullen","text":"In the mid seventeen hundreds, Scottish professor William Cullen made a liquid called ether boil away in a vacuum.","cap":"In the mid-1700s, Scottish professor William Cullen made a liquid called ether boil away in a vacuum."},
+{"scene":"cullen","text":"As it evaporated, it soaked up heat, and a little ice formed. Artificial cold was born.","pause":0.35},
+{"scene":"gorrie","text":"In eighteen fifty-one, Florida doctor John Gorrie patented an ice machine. He wanted to cool hospital rooms for patients with fevers.","cap":"In 1851, Florida doctor John Gorrie patented an ice machine. He wanted to cool hospital rooms for patients with fevers.","pause":0.35},
+{"scene":"home","text":"In nineteen twenty-seven, General Electric's Monitor Top became one of the first popular electric fridges for the home.","cap":"In 1927, General Electric's Monitor Top became one of the first popular electric fridges for the home.","pause":0.35},
+{"scene":"science","text":"Here's the trick. Inside, a refrigerant boils and soaks up heat from your food."},
+{"scene":"science","text":"A compressor squeezes the gas, and the coils at the back release that heat into your kitchen. Then it cycles round again.","pause":0.35},
+{"scene":"today","text":"That's why the back of your fridge feels warm. It's your food's heat!","pause":0.35},
+{"scene":"end","text":"Follow Scienxo for more amazing inventions, and share this with a friend who's always opening the fridge!"}
+]

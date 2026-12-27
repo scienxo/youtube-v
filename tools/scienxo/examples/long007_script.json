@@ -1,0 +1,524 @@
+[
+ {
+  "v": {
+   "type": "title",
+   "icon": "fridge",
+   "t": "THE REFRIGERATOR",
+   "t2": "THE SCIENCE OF MAKING COLD",
+   "sub": "The full story and how every fridge works"
+  },
+  "text": "Open your fridge, and a breath of cold air spills out. Inside, milk stays fresh for days, and ice cream stays frozen solid, even on the hottest day of the year."
+ },
+ {
+  "text": "It feels completely ordinary. But making cold whenever we want is one of the cleverest tricks humans ever learned."
+ },
+ {
+  "text": "And here is the surprising part: your fridge does not create cold at all. It moves heat, from inside the box to the outside."
+ },
+ {
+  "text": "Today on Scienxo: how people kept food cool before machines, who invented artificial cold, and the science that makes every refrigerator work.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "1",
+   "t": "LIFE BEFORE THE FRIDGE"
+  },
+  "text": "Chapter one. Life before the fridge.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "spoil"
+  },
+  "text": "For most of history, food was a race against time. Warm food spoils quickly, because bacteria and mould grow fastest when it is warm."
+ },
+ {
+  "text": "Meat, milk and fish could go bad in a day or two. So people salted, dried, smoked and pickled their food to make it last.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "yakhchal"
+  },
+  "text": "But some people found a way to store cold itself. More than two thousand years ago, people in ancient Persia built yakh-chahls: huge domed ice houses in the desert.",
+  "cap": "But some people found a way to store cold itself. More than 2,000 years ago, people in ancient Persia built yakhchals: huge domed ice houses in the desert."
+ },
+ {
+  "text": "In winter, water was led into shallow pools, where it froze on cold nights. The ice was cut into blocks and stored in a deep pit, beneath thick walls of mud brick."
+ },
+ {
+  "text": "Those thick walls kept the summer heat out, so the ice could last for months."
+ },
+ {
+  "text": "In Europe, rich estates had ice houses too, packed with ice from frozen lakes and covered with straw or sawdust to slow the melting.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "pot"
+  },
+  "text": "And in hot, dry places, people used another trick: evaporation. Water seeps through a porous clay pot, evaporates from its surface, and carries heat away with it."
+ },
+ {
+  "text": "It is the same reason you feel cold when you step out of a swimming pool. Remember this idea. It is the secret behind every modern fridge.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "2",
+   "t": "THE ICE KING"
+  },
+  "text": "Chapter two. The Ice King.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "person",
+   "name": "FREDERIC TUDOR",
+   "items": [
+    "Born 1783, Boston, USA",
+    "Began shipping ice in 1806",
+    "Known as \"the Ice King\"",
+    "Built a worldwide ice trade"
+   ]
+  },
+  "text": "In eighteen oh six, a young businessman from Boston named Frederic Tudor had a bold idea.",
+  "cap": "In 1806, a young businessman from Boston named Frederic Tudor had a bold idea."
+ },
+ {
+  "text": "Every winter, the frozen ponds of New England were full of free ice. Why not sell it to people in hot countries?",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "icetrade"
+  },
+  "text": "His first shipment sailed to the Caribbean island of Martinique. Many people thought the idea was ridiculous, and the early voyages lost money, as much of the ice melted on the way."
+ },
+ {
+  "text": "But Tudor kept improving. He packed the ice in sawdust, built insulated ice houses at each port, and sold ice cut into neat blocks that stacked tightly together."
+ },
+ {
+  "text": "Within a few decades, ice from Massachusetts was being shipped to the Caribbean, to the southern United States, and even as far as India.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "icebox"
+  },
+  "text": "At home, people kept food in an icebox: a wooden cabinet lined with metal and insulation. A block of ice sat at the top. Cold air sinks, so it flowed down over the food."
+ },
+ {
+  "text": "An iceman delivered fresh blocks every few days. But natural ice depended on cold winters, and it was not always clean. The world needed a way to make cold artificially.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "3",
+   "t": "MAKING COLD FROM NOTHING"
+  },
+  "text": "Chapter three. Making cold from nothing.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "evaporation"
+  },
+  "text": "To understand how, let's go back to that swimming pool. In a liquid, molecules are always moving and bumping into each other."
+ },
+ {
+  "text": "The fastest molecules at the surface can escape into the air. When they leave, they take energy with them, so the liquid left behind gets colder."
+ },
+ {
+  "text": "Some liquids evaporate much more easily than water. When they evaporate quickly, they can soak up a lot of heat.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "cullen"
+  },
+  "text": "In the mid seventeen hundreds, the Scottish professor William Cullen tried an experiment. He put a container of ether, a liquid that evaporates very easily, under a vacuum pump.",
+  "cap": "In the mid-1700s, the Scottish professor William Cullen tried an experiment. He put a container of ether, a liquid that evaporates very easily, under a vacuum pump."
+ },
+ {
+  "text": "As the pump lowered the pressure, the ether boiled rapidly, pulling heat from its surroundings. A little ice even formed."
+ },
+ {
+  "text": "It was the first known demonstration of artificial refrigeration. But Cullen never turned it into a practical machine. The ether simply escaped and was lost.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "loop"
+  },
+  "text": "The solution was to capture the vapour and use it again. In eighteen oh five, the American inventor Oliver Evans described a closed cycle that would do exactly that, but he never built it.",
+  "cap": "The solution was to capture the vapour and use it again. In 1805, the American inventor Oliver Evans described a closed cycle that would do exactly that, but he never built it."
+ },
+ {
+  "text": "In eighteen thirty-four, Jacob Perkins, an American inventor living in London, patented a working machine based on this idea.",
+  "cap": "In 1834, Jacob Perkins, an American inventor living in London, patented a working machine based on this idea."
+ },
+ {
+  "text": "A pump compressed the vapour until it turned back into a liquid, and the liquid evaporated again to make cold, over and over, in a sealed loop. This vapour compression cycle is still used in almost every fridge today.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "4",
+   "t": "THE ICE MACHINES"
+  },
+  "text": "Chapter four. The ice machines.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "gorrie"
+  },
+  "text": "In the hot, humid town of Apalachicola, Florida, a doctor named John Gorrie was worried about his patients, who were suffering from fevers such as yellow fever."
+ },
+ {
+  "text": "He believed cooler air would help them recover. So he built a machine that compressed air and then let it expand. Expanding air gets cold, and his machine could make ice."
+ },
+ {
+  "text": "He received a United States patent in eighteen fifty-one. Sadly, he could not find investors, and he died a few years later, before his invention could succeed.",
+  "cap": "He received a United States patent in 1851. Sadly, he could not find investors, and he died a few years later, before his invention could succeed.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "person",
+   "name": "JAMES HARRISON",
+   "items": [
+    "Scottish-born, lived in Australia",
+    "Printer and newspaper owner",
+    "Built ether ice machines, 1850s",
+    "Cooled breweries and meat works"
+   ]
+  },
+  "text": "In Australia, a Scottish-born newspaper printer named James Harrison noticed something odd. When he cleaned metal type with ether, the metal became very cold."
+ },
+ {
+  "text": "In the eighteen fifties, he built large ice-making machines that used ether, and breweries and meat works soon used his designs.",
+  "cap": "In the 1850s, he built large ice-making machines that used ether, and breweries and meat works soon used his designs.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "absorption"
+  },
+  "text": "In France, Ferdinand Kah-ray took a different path. In eighteen fifty-nine, he built a machine that used ammonia dissolved in water, and used heat instead of a pump to drive the cycle. This is called absorption refrigeration.",
+  "cap": "In France, Ferdinand Carré took a different path. In 1859, he built a machine that used ammonia dissolved in water, and used heat instead of a pump to drive the cycle. This is called absorption refrigeration."
+ },
+ {
+  "v": {
+   "type": "person",
+   "name": "CARL VON LINDE",
+   "items": [
+    "German engineer, born 1842",
+    "Efficient compression machines",
+    "Switched to ammonia in 1876",
+    "Breweries brewed all year"
+   ]
+  },
+  "text": "Then came the German engineer Carl von Lin-duh. In the eighteen seventies, he designed efficient, reliable compression machines, first using methyl ether, and then ammonia.",
+  "cap": "Then came the German engineer Carl von Linde. In the 1870s, he designed efficient, reliable compression machines, first using methyl ether, and then ammonia."
+ },
+ {
+  "text": "Brewers loved them. Beer needs cool, steady temperatures, and now breweries could make it all year round, whatever the weather.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "5",
+   "t": "FROZEN ACROSS THE OCEAN"
+  },
+  "text": "Chapter five. Frozen across the ocean.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "voyage"
+  },
+  "text": "Refrigeration was about to change what the world ate. Countries like Argentina, Australia and New Zealand had huge numbers of sheep and cattle, but no way to get the meat to hungry cities in Europe."
+ },
+ {
+  "text": "In eighteen seventy-seven, French ships fitted with refrigeration machines began carrying frozen meat from South America to France.",
+  "cap": "In 1877, French ships fitted with refrigeration machines began carrying frozen meat from South America to France."
+ },
+ {
+  "text": "Then, in eighteen eighty-two, the sailing ship Duh-nee-din left New Zealand carrying thousands of frozen sheep carcasses.",
+  "cap": "Then, in 1882, the sailing ship Dunedin left New Zealand carrying thousands of frozen sheep carcasses."
+ },
+ {
+  "text": "Its refrigeration machine ran for the whole voyage, which lasted more than three months. When it reached London, the meat was in excellent condition."
+ },
+ {
+  "text": "It was the start of a global trade in frozen and chilled food. The modern cold chain was born.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "6",
+   "t": "THE FRIDGE COMES HOME"
+  },
+  "text": "Chapter six. The fridge comes home.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "homefridge"
+  },
+  "text": "In the early nineteen hundreds, small electric motors made it possible to bring a refrigerator into the kitchen.",
+  "cap": "In the early 1900s, small electric motors made it possible to bring a refrigerator into the kitchen."
+ },
+ {
+  "text": "Early home fridges were expensive and noisy. Some had their machinery in the basement, with pipes running up to the cabinet."
+ },
+ {
+  "text": "Brands like Kelvinator and Frigidaire began selling electric fridges in the late nineteen tens.",
+  "cap": "Brands like Kelvinator and Frigidaire began selling electric fridges in the late 1910s.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "monitortop"
+  },
+  "text": "In nineteen twenty-seven, General Electric launched the Monitor Top. Its whole machine was sealed inside a round housing on top of the cabinet. It was reliable, and it became one of the first widely popular electric fridges.",
+  "cap": "In 1927, General Electric launched the Monitor Top. Its whole machine was sealed inside a round housing on top of the cabinet. It was reliable, and it became one of the first widely popular electric fridges."
+ },
+ {
+  "text": "At first it cost around five hundred and twenty-five dollars, a lot of money at the time. But prices fell, and by the nineteen fifties, most homes in the United States had a fridge.",
+  "cap": "At first it cost around 525 dollars, a lot of money at the time. But prices fell, and by the 1950s, most homes in the United States had a fridge.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "leak"
+  },
+  "text": "There was a dark side, though. Early fridges used gases like ammonia, sulphur dioxide and methyl chloride. They worked well, but they were toxic, and some could burn."
+ },
+ {
+  "text": "A leaking fridge could be deadly. After reading about a family in Berlin killed by a leak, Albert Einstein and the physicist Leo Zil-ard designed a fridge with no moving parts, and patented it in nineteen thirty.",
+  "cap": "A leaking fridge could be deadly. After reading about a family in Berlin killed by a leak, Albert Einstein and the physicist Leo Szilard designed a fridge with no moving parts, and patented it in 1930.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "7",
+   "t": "THE MIRACLE GAS"
+  },
+  "text": "Chapter seven. The miracle gas.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "freon"
+  },
+  "text": "The industry needed a safer refrigerant. In nineteen thirty, chemist Thomas Midgley and his team introduced a new family of chemicals called chlorofluorocarbons, or C F Cs.",
+  "cap": "The industry needed a safer refrigerant. In 1930, chemist Thomas Midgley and his team introduced a new family of chemicals called chlorofluorocarbons, or CFCs."
+ },
+ {
+  "text": "C F Cs, sold under the name Freon, were not toxic and did not burn. Midgley famously breathed in the gas and then blew out a candle with it, to show how safe it was.",
+  "cap": "CFCs, sold under the name Freon, were not toxic and did not burn. Midgley famously breathed in the gas and then blew out a candle with it, to show how safe it was."
+ },
+ {
+  "text": "Freon made fridges and air conditioners safe for every home. It seemed like the perfect solution.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "ozone"
+  },
+  "text": "But in nineteen seventy-four, the chemists Mario Molina and Sherwood Rowland warned that C F Cs drifting high into the atmosphere could destroy ozone.",
+  "cap": "But in 1974, the chemists Mario Molina and Sherwood Rowland warned that CFCs drifting high into the atmosphere could destroy ozone."
+ },
+ {
+  "text": "The ozone layer protects life on Earth from the Sun's harmful ultraviolet light. Ultraviolet light breaks C F C molecules apart and releases chlorine, and a single chlorine atom can destroy thousands of ozone molecules.",
+  "cap": "The ozone layer protects life on Earth from the Sun's harmful ultraviolet light. Ultraviolet light breaks CFC molecules apart and releases chlorine, and a single chlorine atom can destroy thousands of ozone molecules."
+ },
+ {
+  "text": "In nineteen eighty-five, scientists reported a huge seasonal hole in the ozone layer over Antarctica.",
+  "cap": "In 1985, scientists reported a huge seasonal hole in the ozone layer over Antarctica.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "timeline",
+   "head": "SAVING THE OZONE LAYER",
+   "items": [
+    [
+     "1930",
+     "Freon (CFCs) introduced"
+    ],
+    [
+     "1974",
+     "Ozone warning"
+    ],
+    [
+     "1985",
+     "Ozone hole found"
+    ],
+    [
+     "1987",
+     "Montreal Protocol"
+    ],
+    [
+     "2016",
+     "Kigali Amendment"
+    ]
+   ]
+  },
+  "text": "The world acted."
+ },
+ {
+  "text": "Scientists sounded the alarm in nineteen seventy-four, and the ozone hole was discovered in nineteen eighty-five.",
+  "cap": "Scientists sounded the alarm in 1974, and the ozone hole was discovered in 1985."
+ },
+ {
+  "text": "In nineteen eighty-seven, the Montreal Protocol began phasing out C F Cs, and the ozone layer is now slowly healing.",
+  "cap": "In 1987, the Montreal Protocol began phasing out CFCs, and the ozone layer is now slowly healing."
+ },
+ {
+  "text": "In twenty sixteen, the Kigali Amendment began cutting H F Cs as well. They replaced C F Cs, but they are powerful greenhouse gases. Many modern fridges now use isobutane, which is much kinder to the climate.",
+  "cap": "In 2016, the Kigali Amendment began cutting HFCs as well. They replaced CFCs, but they are powerful greenhouse gases. Many modern fridges now use isobutane, which is much kinder to the climate.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "8",
+   "t": "HOW A FRIDGE WORKS"
+  },
+  "text": "Chapter eight. How a fridge works.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "heatflow"
+  },
+  "text": "So how does a modern fridge actually work? Start with one simple rule: on its own, heat always flows from something warm to something colder."
+ },
+ {
+  "text": "To keep the inside of a fridge cold, we must push heat the other way: out of the cold box, into the warmer kitchen. That takes energy, and that is the job of the machinery.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "pressure"
+  },
+  "text": "The key is a liquid called a refrigerant, which boils at a very low temperature. Isobutane, for example, boils at about minus twelve degrees Celsius at normal air pressure.",
+  "cap": "The key is a liquid called a refrigerant, which boils at a very low temperature. Isobutane, for example, boils at about -12 °C at normal air pressure."
+ },
+ {
+  "text": "And the boiling point of any liquid depends on pressure. Lower the pressure, and it boils at a lower temperature. Raise the pressure, and it can stay liquid even when it is hot."
+ },
+ {
+  "text": "That is why, on top of Mount Everest, water boils at only about seventy degrees Celsius.",
+  "cap": "That is why, on top of Mount Everest, water boils at only about 70 °C.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "cycle"
+  },
+  "text": "Now let's follow the refrigerant around the loop. Step one: inside the fridge, it flows through the evaporator at low pressure. It boils, and soaks up heat from the food and the air."
+ },
+ {
+  "text": "Step two: the compressor, usually at the bottom of the back, squeezes this gas. Its pressure and temperature rise, so now it is hotter than your kitchen."
+ },
+ {
+  "text": "Step three: the hot gas flows through the condenser coils on the back or sides of the fridge. It gives its heat to the room, and condenses back into a liquid."
+ },
+ {
+  "text": "Step four: the liquid passes through a narrow tube or valve, where its pressure suddenly drops. It becomes very cold, and flows back into the evaporator to start again."
+ },
+ {
+  "text": "Round and round it goes, carrying heat out of the box, like a bucket bailing water out of a boat.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "FRIDGE FACTS",
+   "items": [
+    "The warm back: heat from your food",
+    "An open fridge warms the kitchen",
+    "Fridge 4 °C or less, freezer -18 °C",
+    "Air conditioners use the same cycle"
+   ]
+  },
+  "text": "That is why the back of a fridge feels warm: that warmth came from your food."
+ },
+ {
+  "text": "And leaving the door open will never cool your kitchen. The fridge just moves heat around in a circle, and its motor adds even more heat."
+ },
+ {
+  "text": "Food safety experts recommend keeping a fridge at about four degrees Celsius or below, and a freezer at minus eighteen. At those temperatures, bacteria grow very slowly, or stop growing.",
+  "cap": "Food safety experts recommend keeping a fridge at about 4 °C or below, and a freezer at -18 °C. At those temperatures, bacteria grow very slowly, or stop growing."
+ },
+ {
+  "text": "And the very same cycle runs your air conditioner, and the heat pumps that warm homes in winter. They are all machines for moving heat.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "9",
+   "t": "A COOLER WORLD"
+  },
+  "text": "Chapter nine. A cooler world.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "coldchain"
+  },
+  "text": "Today, refrigeration is everywhere. Cold chains carry food from farms to supermarkets in refrigerated trucks, ships and warehouses."
+ },
+ {
+  "text": "They keep vaccines and medicines safe, and they let farmers, fishermen and shops sell fresh food far from where it was produced.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "count",
+   "n": "5.4 BILLION",
+   "label": "cooling systems in use worldwide (IIR estimate)"
+  },
+  "text": "The International Institute of Refrigeration estimates that about five point four billion refrigeration, air conditioning and heat pump systems are in use around the world.",
+  "cap": "The International Institute of Refrigeration estimates that about 5.4 billion refrigeration, air-conditioning and heat pump systems are in use around the world."
+ },
+ {
+  "text": "Together, they use around a fifth of the world's electricity. Yet about twelve percent of the world's food is still lost because there is not enough cold storage.",
+  "cap": "Together, they use around a fifth of the world's electricity. Yet about 12% of the world's food is still lost because there is not enough cold storage."
+ },
+ {
+  "text": "That is why engineers are building fridges that use less energy and cleaner refrigerants, and even solar-powered fridges for places with no electricity grid.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "recap"
+  },
+  "text": "So the next time you open your fridge, remember the long journey behind it: Persian ice houses, ships full of ice, a professor with a vacuum pump, and a clever loop that moves heat out of the box."
+ },
+ {
+  "text": "Not bad for a box in the kitchen.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "end",
+   "next": "Why Is Space Dark?"
+  },
+  "text": "If you enjoyed this story, please share it with a friend who loves science, and follow Scienxo for a new video every day. Tomorrow: why is space dark at night?"
+ }
+]
