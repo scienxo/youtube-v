@@ -1,0 +1,497 @@
+[
+ {
+  "v": {
+   "type": "title",
+   "icon": "space",
+   "t": "WHY IS SPACE DARK?",
+   "t2": "THE MYSTERY OF THE NIGHT SKY",
+   "sub": "Olbers' paradox and the age of the universe"
+  },
+  "text": "Step outside on a clear night, far from the city lights, and look up. You will see thousands of stars, scattered across a deep, black sky."
+ },
+ {
+  "text": "It seems like the most obvious thing in the world. The Sun has set, so of course it is dark."
+ },
+ {
+  "text": "But for more than four hundred years, that simple darkness puzzled some of the greatest minds in science. And the answer turned out to tell us something enormous: that the universe had a beginning."
+ },
+ {
+  "text": "Today on Scienxo: why space is black, the famous puzzle known as Olbers' paradox, and how a dark night sky reveals the story of the whole cosmos.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "1",
+   "t": "A BLACK SKY AT NOON"
+  },
+  "text": "Chapter one. A black sky at noon.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "scatter"
+  },
+  "text": "Let's start with an easier question. Why is the sky blue during the day, but black in space, even when the Sun is shining?"
+ },
+ {
+  "text": "Sunlight looks white, but it is a mixture of every colour of the rainbow. When it enters our atmosphere, it bumps into the tiny molecules of nitrogen and oxygen in the air."
+ },
+ {
+  "text": "Those molecules scatter short, blue wavelengths much more strongly than long, red ones. This is called Rayleigh scattering."
+ },
+ {
+  "text": "So blue light bounces around the sky and reaches your eyes from every direction. That is why the whole sky glows blue.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "astro"
+  },
+  "text": "Now go up into space. Above the atmosphere there is almost no air, so there is nothing to scatter the sunlight."
+ },
+ {
+  "text": "Light travels straight from the Sun, past the astronaut, and on into the distance. Unless it hits something, like the Earth, a spacecraft or the astronaut's helmet, it never reaches their eyes."
+ },
+ {
+  "text": "So astronauts see a blazing Sun, sitting in a pitch black sky. On the Moon, which has no real atmosphere, the sky is black even at midday.",
+  "pause": 0.4
+ },
+ {
+  "text": "That explains why space looks black next to a bright Sun. But it leaves a much deeper mystery. Look away from the Sun, out into the universe, and there are countless stars. Why don't they light up the sky?",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "2",
+   "t": "THE PARADOX"
+  },
+  "text": "Chapter two. The paradox.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "infinite"
+  },
+  "text": "Imagine a universe that goes on forever in every direction. It has always existed, it never changes, and it is filled evenly with stars."
+ },
+ {
+  "text": "Now pick any direction in the sky and follow it outwards, like a straight line. Sooner or later, that line must hit a star."
+ },
+ {
+  "text": "Do the same for the next direction, and the next. In a universe like this, every single line of sight ends on the surface of a star.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "forest"
+  },
+  "text": "Here is a way to picture it. Imagine standing in the middle of a huge forest."
+ },
+ {
+  "text": "Near you, you can see gaps between the trees. But if the forest is big enough, every gap is filled by a more distant trunk. Wherever you look, your view ends on a tree."
+ },
+ {
+  "text": "Stars would do the same. The whole sky would be one solid wall of starlight, as bright as the surface of the Sun, day and night.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "shells"
+  },
+  "text": "But wait, you might say. Distant stars look fainter. Surely that helps?"
+ },
+ {
+  "text": "It does not. A star twice as far away looks four times fainter. But imagine the sky divided into thin shells, like the layers of an onion."
+ },
+ {
+  "text": "A shell twice as far away is bigger, and holds four times as many stars. Four times as many stars, each four times fainter, give exactly the same amount of light."
+ },
+ {
+  "text": "So every shell adds the same brightness, and in an endless universe there are endless shells. The sky should blaze.",
+  "pause": 0.4
+ },
+ {
+  "text": "But it doesn't. The night sky is dark. Something in this picture must be wrong. This contradiction is called Olbers' paradox.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "3",
+   "t": "FOUR CENTURIES OF PUZZLING"
+  },
+  "text": "Chapter three. Four centuries of puzzling.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "timeline",
+   "head": "WHO ASKED THE QUESTION?",
+   "items": [
+    [
+     "1576",
+     "Thomas Digges: infinite stars"
+    ],
+    [
+     "1610",
+     "Johannes Kepler: a finite universe?"
+    ],
+    [
+     "1720",
+     "Edmond Halley"
+    ],
+    [
+     "1744",
+     "Jean-Philippe de Chéseaux"
+    ],
+    [
+     "1823",
+     "Heinrich Olbers"
+    ]
+   ]
+  },
+  "text": "The puzzle is named after the German astronomer Heinrich Olbers, but he was far from the first to notice it."
+ },
+ {
+  "text": "In fifteen seventy-six, the English astronomer Thomas Digges described a universe with stars scattered endlessly through space.",
+  "cap": "In 1576, the English astronomer Thomas Digges described a universe with stars scattered endlessly through space."
+ },
+ {
+  "text": "In sixteen ten, Johannes Kepler used the dark night sky as an argument against that idea. If the sky is dark, he reasoned, the universe of stars must be finite.",
+  "cap": "In 1610, Johannes Kepler used the dark night sky as an argument against that idea. If the sky is dark, he reasoned, the universe of stars must be finite."
+ },
+ {
+  "text": "Around seventeen twenty, Edmond Halley, famous for his comet, wrote about the problem too.",
+  "cap": "Around 1720, Edmond Halley, famous for his comet, wrote about the problem too."
+ },
+ {
+  "text": "In seventeen forty-four, the Swiss astronomer Jean-Philippe de Shay-zoh worked out that an endless field of stars would make the sky blindingly bright.",
+  "cap": "In 1744, the Swiss astronomer Jean-Philippe de Chéseaux worked out that an endless field of stars would make the sky blindingly bright."
+ },
+ {
+  "text": "And in eighteen twenty-three, Heinrich Olbers, a doctor from Bremen who studied the sky at night, wrote about it again. His name stuck to the puzzle in the twentieth century.",
+  "cap": "And in 1823, Heinrich Olbers, a doctor from Bremen who studied the sky at night, wrote about it again. His name stuck to the puzzle in the twentieth century.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "person",
+   "name": "HEINRICH OLBERS",
+   "items": [
+    "Born 1758, near Bremen, Germany",
+    "A doctor who studied the stars at night",
+    "Discovered Pallas and Vesta",
+    "Wrote about the dark sky in 1823"
+   ]
+  },
+  "text": "Olbers was a skilled astronomer. He discovered two of the largest asteroids, Pallas in eighteen oh two and Vesta in eighteen oh seven.",
+  "cap": "Olbers was a skilled astronomer. He discovered two of the largest asteroids, Pallas in 1802 and Vesta in 1807."
+ },
+ {
+  "text": "And he had a suggestion for solving the paradox. Perhaps, he said, clouds of dust and gas between the stars block the distant starlight.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "4",
+   "t": "ANSWERS THAT DON'T WORK"
+  },
+  "text": "Chapter four. Answers that don't work.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "dust"
+  },
+  "text": "Olbers' idea sounds sensible. Space really does contain dust, and it really does block some starlight. But it cannot solve the paradox."
+ },
+ {
+  "text": "When dust absorbs light, it absorbs energy, and it warms up. In a universe that has existed forever, the dust would keep absorbing starlight until it became as hot as the stars themselves."
+ },
+ {
+  "text": "Then the dust would glow just as brightly as the stars. The sky would still blaze. Hiding the light only moves the problem somewhere else.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "WHY THESE IDEAS FAIL",
+   "items": [
+    "Dust heats up and glows",
+    "Hidden stars: the sky is still full",
+    "A finite cluster: we see galaxies everywhere",
+    "Fainter stars: more of them"
+   ]
+  },
+  "text": "Others suggested that nearby stars might simply hide the ones behind them. But that does not help either."
+ },
+ {
+  "text": "If every line of sight already ends on a star, it does not matter which star it is. The sky is still covered."
+ },
+ {
+  "text": "Kepler's idea, a limited collection of stars surrounded by empty darkness, is closer. Our own galaxy, the Milky Way, does have an edge."
+ },
+ {
+  "text": "But today, telescopes see galaxies in every direction we look, as far as they can see. Hundreds of billions of them. The universe does not seem to run out.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "5",
+   "t": "LIGHT TAKES TIME"
+  },
+  "text": "Chapter five. Light takes time.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "lightspeed"
+  },
+  "text": "The real clue is something we now take for granted. Light does not arrive instantly. It travels at about three hundred thousand kilometres every second.",
+  "cap": "The real clue is something we now take for granted. Light does not arrive instantly. It travels at about 300,000 km every second."
+ },
+ {
+  "text": "That is incredibly fast, but space is incredibly big. Light from the Sun takes about eight minutes to reach us.",
+  "cap": "That is incredibly fast, but space is incredibly big. Light from the Sun takes about 8 minutes to reach us."
+ },
+ {
+  "text": "Light from the Andromeda galaxy, our large neighbour, takes about two and a half million years.",
+  "cap": "Light from the Andromeda galaxy, our large neighbour, takes about 2.5 million years."
+ },
+ {
+  "text": "So when you look far into space, you are also looking back in time. You see distant galaxies as they were when their light set off.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "poe"
+  },
+  "text": "Surprisingly, one of the first people to see how this solves the paradox was not a scientist, but a writer: Edgar Allan Poe."
+ },
+ {
+  "text": "In eighteen forty-eight, in a long prose poem called Eureka, Poe suggested that the darkness could be explained if light from the most distant stars had not yet had time to reach us.",
+  "cap": "In 1848, in a long prose poem called Eureka, Poe suggested that the darkness could be explained if light from the most distant stars had not yet had time to reach us."
+ },
+ {
+  "text": "Then, in nineteen oh one, the physicist Lord Kelvin did the calculations. He showed that to cover the whole sky, we would need to see stars much farther away than light could have travelled in the time that stars have existed.",
+  "cap": "Then, in 1901, the physicist Lord Kelvin did the calculations. He showed that to cover the whole sky, we would need to see stars much farther away than light could have travelled in the time that stars have existed."
+ },
+ {
+  "text": "In other words, the sky is dark because the universe is not old enough for the starlight to fill it.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "6",
+   "t": "THE UNIVERSE HAD A BEGINNING"
+  },
+  "text": "Chapter six. The universe had a beginning.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "expand"
+  },
+  "text": "In the twentieth century, astronomers discovered why the universe has a limited age."
+ },
+ {
+  "text": "In nineteen twenty-nine, Edwin Hubble and others showed that distant galaxies are moving away from us, and the farther away they are, the faster they recede. The universe is expanding.",
+  "cap": "In 1929, Edwin Hubble and others showed that distant galaxies are moving away from us, and the farther away they are, the faster they recede. The universe is expanding."
+ },
+ {
+  "text": "Run that expansion backwards, and everything comes together in a hot, dense beginning: the Big Bang."
+ },
+ {
+  "v": {
+   "type": "horizon"
+  },
+  "text": "Today, the best measurements say the universe is about thirteen point eight billion years old.",
+  "cap": "Today, the best measurements say the universe is about 13.8 billion years old."
+ },
+ {
+  "text": "That means there is a limit to how far we can see. Light from beyond that limit simply has not had time to arrive. The region we can see is called the observable universe."
+ },
+ {
+  "text": "Go back to the forest. Imagine it is not endless, and you can only see trees whose light has reached you. Beyond a certain distance, there are gaps everywhere, and through those gaps you see darkness.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "lifetime"
+  },
+  "text": "There is a second reason too. Stars do not shine forever. A star like the Sun lasts about ten billion years, and many stars burn out much sooner."
+ },
+ {
+  "text": "Stars simply do not live long enough, or pour out enough energy, to fill all of space with bright light."
+ },
+ {
+  "text": "In his nineteen eighty-seven book, Darkness at Night, the cosmologist Edward Harrison argued that this, the limited age of the universe and of its stars, is the main reason the night is dark.",
+  "cap": "In his 1987 book, Darkness at Night, the cosmologist Edward Harrison argued that this, the limited age of the universe and of its stars, is the main reason the night is dark.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "7",
+   "t": "STRETCHED LIGHT"
+  },
+  "text": "Chapter seven. Stretched light.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "redshift"
+  },
+  "text": "The expanding universe adds one more effect. As light travels through expanding space, its waves are stretched."
+ },
+ {
+  "text": "Stretched light has a longer wavelength. Blue light becomes red, and red light becomes infrared, which our eyes cannot see. Astronomers call this redshift."
+ },
+ {
+  "text": "Stretched light also carries less energy. So the most distant galaxies are dimmed even more, and pushed out of the colours our eyes can detect.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "webb"
+  },
+  "text": "This is one reason the James Webb Space Telescope, launched in twenty twenty-one, was built to see infrared light.",
+  "cap": "This is one reason the James Webb Space Telescope, launched in 2021, was built to see infrared light."
+ },
+ {
+  "text": "The light from the earliest galaxies has been stretched so much that it now arrives as infrared. To see the young universe, you have to look beyond the rainbow.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "8",
+   "t": "THE SKY THAT GLOWS"
+  },
+  "text": "Chapter eight. The sky that glows.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "early"
+  },
+  "text": "And now for the most beautiful twist in the story. In one sense, Olbers was right. The whole sky really is glowing, in every direction."
+ },
+ {
+  "text": "In its first few hundred thousand years, the universe was filled with a hot, glowing fog of gas. Light could not travel far before bouncing off free electrons."
+ },
+ {
+  "text": "About three hundred and eighty thousand years after the Big Bang, the universe cooled to about three thousand degrees Celsius. Atoms formed, the fog cleared, and light was set free.",
+  "cap": "About 380,000 years after the Big Bang, the universe cooled to about 3,000 °C. Atoms formed, the fog cleared, and light was set free."
+ },
+ {
+  "text": "At that moment, the entire sky was as bright and hot as the surface of a star. Olbers' bright sky really happened, long ago.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "cmb"
+  },
+  "text": "Since then, the universe has stretched by about eleven hundred times. That ancient light has been stretched from a bright glow into faint microwaves.",
+  "cap": "Since then, the universe has stretched by about 1,100 times. That ancient light has been stretched from a bright glow into faint microwaves."
+ },
+ {
+  "text": "Today it is called the cosmic microwave background. It has a temperature of only about two point seven degrees above absolute zero, about minus two hundred and seventy degrees Celsius.",
+  "cap": "Today it is called the cosmic microwave background. It has a temperature of only about 2.7 degrees above absolute zero, about -270 °C."
+ },
+ {
+  "v": {
+   "type": "horn"
+  },
+  "text": "It was discovered by accident in nineteen sixty-four by Arno Penzias and Robert Wilson, two radio engineers at Bell Labs in New Jersey.",
+  "cap": "It was discovered by accident in 1964 by Arno Penzias and Robert Wilson, two radio engineers at Bell Labs in New Jersey."
+ },
+ {
+  "text": "Their huge horn-shaped antenna picked up a faint hiss that came from every direction, day and night. They even cleaned out pigeon droppings, but the hiss stayed."
+ },
+ {
+  "text": "It was the afterglow of the Big Bang, and in nineteen seventy-eight they shared the Nobel Prize in Physics for finding it.",
+  "cap": "It was the afterglow of the Big Bang, and in 1978 they shared the Nobel Prize in Physics for finding it.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "static"
+  },
+  "text": "You may even have seen it yourself. On old televisions tuned between channels, a small part of the snowy static, roughly one percent, came from this ancient light.",
+  "cap": "You may even have seen it yourself. On old televisions tuned between channels, a small part of the snowy static, roughly 1%, came from this ancient light."
+ },
+ {
+  "text": "If our eyes could see microwaves, the night sky would not be dark at all. It would glow evenly from horizon to horizon.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "9",
+   "t": "WHAT THE DARK TELLS US"
+  },
+  "text": "Chapter nine. What the dark tells us.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "WHY THE NIGHT IS DARK",
+   "items": [
+    "The universe is 13.8 billion years old",
+    "Light has had limited time to reach us",
+    "Stars burn out",
+    "Expansion stretches and dims light"
+   ]
+  },
+  "text": "So why is space dark? Let's put it all together."
+ },
+ {
+  "text": "The universe had a beginning, about thirteen point eight billion years ago, so light from most of space has not had time to reach us.",
+  "cap": "The universe had a beginning, about 13.8 billion years ago, so light from most of space has not had time to reach us."
+ },
+ {
+  "text": "Stars do not live forever, and cannot fill space with light. And the expansion of space stretches and dims the light from the most distant places."
+ },
+ {
+  "text": "The oldest light of all has been stretched into microwaves, invisible to our eyes. That is why the sky looks black between the stars.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "future"
+  },
+  "text": "And the story is not over. In nineteen ninety-eight, astronomers found that the expansion of the universe is speeding up.",
+  "cap": "And the story is not over. In 1998, astronomers found that the expansion of the universe is speeding up."
+ },
+ {
+  "text": "Over many billions of years, distant galaxies will move away faster and faster. Their light will be stretched more and more, until they fade from view."
+ },
+ {
+  "text": "Far in the future, astronomers in our part of the cosmos may see a much emptier, darker sky than we do today.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "recap"
+  },
+  "text": "So the next time you step outside on a clear night, remember: the darkness between the stars is not empty nothing. It is evidence. It tells us the universe had a beginning."
+ },
+ {
+  "text": "A question a child could ask turned out to have one of the biggest answers in science.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "end",
+   "next": "How Big Is the Sun?"
+  },
+  "text": "If you enjoyed this video, please share it with a friend who loves the night sky, and follow Scienxo for a new science video every day. Tomorrow: how big is the Sun, really?"
+ }
+]

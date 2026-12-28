@@ -1,0 +1,13 @@
+[
+{"scene":"hook","text":"Here's a question that puzzled astronomers for centuries. Why is the night sky dark?","pause":0.35},
+{"scene":"infinite","text":"If the universe went on forever, filled with stars, then every direction you look should end on a star.","pause":0.2},
+{"scene":"infinite","text":"The whole sky would blaze as brightly as the surface of the Sun.","pause":0.35},
+{"scene":"forest","text":"It's like standing in an endless forest. Look any way you like, and your view ends on a tree.","pause":0.35},
+{"scene":"olbers","text":"This puzzle is called Olbers' paradox, after the German astronomer Heinrich Olbers, who wrote about it in eighteen twenty-three.","cap":"This puzzle is called Olbers' paradox, after the German astronomer Heinrich Olbers, who wrote about it in 1823.","pause":0.35},
+{"scene":"age","text":"The answer? The universe had a beginning. It's about thirteen point eight billion years old,","cap":"The answer? The universe had a beginning. It's about 13.8 billion years old,","pause":0.15},
+{"scene":"age","text":"so light from most of the distant universe simply hasn't had time to reach us yet.","pause":0.35},
+{"scene":"stretch","text":"And space is expanding. It stretches the oldest light into invisible microwaves.","pause":0.2},
+{"scene":"stretch","text":"So the sky really does glow, just not in colors our eyes can see.","pause":0.35},
+{"scene":"astro","text":"Bonus fact: astronauts see a black sky even in bright sunlight, because there's no air up there to scatter the light.","pause":0.35},
+{"scene":"end","text":"Follow Scienxo for more amazing space facts, and share this with someone who loves the night sky!"}
+]
