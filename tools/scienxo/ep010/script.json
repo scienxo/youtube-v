@@ -1,0 +1,13 @@
+[
+{"scene":"hook","text":"On Venus, a single day lasts longer than a whole year. How is that even possible?","pause":0.35},
+{"scene":"spin","text":"Venus spins incredibly slowly. One full turn on its axis takes about two hundred and forty-three Earth days.","cap":"Venus spins incredibly slowly. One full turn on its axis takes about 243 Earth days.","pause":0.3},
+{"scene":"orbit","text":"But it travels once around the Sun in just two hundred and twenty-five days.","cap":"But it travels once around the Sun in just 225 days.","pause":0.15},
+{"scene":"orbit","text":"So one spin takes longer than one trip around the Sun!","pause":0.35},
+{"scene":"backwards","text":"And Venus spins backwards, compared with almost every other planet.","pause":0.15},
+{"scene":"backwards","text":"So on Venus, the Sun rises in the west and sets in the east.","pause":0.35},
+{"scene":"sunrise","text":"Because it spins and orbits at the same time, one sunrise to the next takes about one hundred and seventeen Earth days.","cap":"Because it spins and orbits at the same time, one sunrise to the next takes about 117 Earth days.","pause":0.35},
+{"scene":"hot","text":"But you wouldn't enjoy the view. The surface is over four hundred and sixty degrees Celsius, hot enough to melt lead.","cap":"But you wouldn't enjoy the view. The surface is over 460°C, hot enough to melt lead.","pause":0.15},
+{"scene":"pressure","text":"And the air presses down about ninety times harder than on Earth, like being nine hundred metres under the sea.","cap":"And the air presses down about 90 times harder than on Earth, like being 900 metres under the sea.","pause":0.35},
+{"scene":"why","text":"Why does Venus spin so strangely? Scientists still aren't sure. A giant ancient collision, or the Sun tugging on its thick atmosphere, may be to blame.","pause":0.35},
+{"scene":"end","text":"Follow Scienxo for more amazing space facts, and share this with a friend who loves the planets!"}
+]

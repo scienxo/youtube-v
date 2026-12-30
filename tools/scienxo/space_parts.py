@@ -38,7 +38,7 @@ def sun(cr, x, y, r, a=1.0, t=0.0, rays=True):
     cr.new_path(); cr.arc(x, y, r, 0, 6.283); cr.set_source(g); cr.fill()
 
 def earth(cr, x, y, r, a=1.0, t=0.0, atmo=1.0, lit_from=(-1, -0.4)):
-    if a <= 0: return
+    if a <= 0 or r <= 0: return
     if atmo > 0: glow_circle(cr, x, y, r * 1.25, SKY, 0.55 * a * atmo)
     cr.new_path(); cr.arc(x, y, r, 0, 6.283); cr.set_source_rgba(0.1, 0.35, 0.75, a); cr.fill()
     cr.save(); cr.new_path(); cr.arc(x, y, r, 0, 6.283); cr.clip()

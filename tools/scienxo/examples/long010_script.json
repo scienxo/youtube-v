@@ -1,0 +1,583 @@
+[
+ {
+  "v": {
+   "type": "title",
+   "icon": "venus",
+   "t": "VENUS",
+   "t2": "THE STRANGEST PLANET NEXT DOOR",
+   "sub": "Earth's twin, or Earth's evil twin?"
+  },
+  "text": "After the Sun and the Moon, it's the brightest natural object in our sky. It shines like a lamp after sunset, or just before dawn."
+ },
+ {
+  "text": "It's Venus, our nearest planetary neighbour. It is almost the same size as Earth, and for centuries people imagined it might be a warm, wet world, full of life."
+ },
+ {
+  "text": "The truth turned out to be far stranger. Today on Scienxo, we're travelling to Venus: a planet where a day is longer than a year, where the Sun rises in the west, and where the ground is hot enough to melt lead.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "1",
+   "t": "EARTH'S TWIN?"
+  },
+  "text": "Chapter one. Earth's twin.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "twins"
+  },
+  "text": "Venus is the second planet from the Sun, and it's often called Earth's twin."
+ },
+ {
+  "text": "It's about twelve thousand one hundred kilometres across, roughly ninety-five percent of Earth's width. Its mass is a little over eighty percent of Earth's, so its gravity is similar too.",
+  "cap": "It's about 12,100 kilometres across, roughly 95% of Earth's width. Its mass is a little over eighty percent of Earth's, so its gravity is similar too."
+ },
+ {
+  "text": "If you could stand on Venus, you would weigh about nine-tenths of what you weigh at home.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "closest"
+  },
+  "text": "Venus also comes closer to Earth than any other planet. At its closest, it's about thirty-eight million kilometres away.",
+  "cap": "Venus also comes closer to Earth than any other planet. At its closest, it's about 38 million kilometres away."
+ },
+ {
+  "text": "But that's where the family resemblance ends. Venus has no moons, no oceans, and no magnetic field like Earth's.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "VENUS AT A GLANCE",
+   "items": [
+    "Second planet from the Sun",
+    "About 95% of Earth's width",
+    "No moons and no oceans",
+    "Covered in permanent clouds"
+   ]
+  },
+  "text": "And it hides behind a thick blanket of clouds that never clears."
+ },
+ {
+  "text": "For a long time, those clouds kept the planet's secrets. Telescopes could see only a bright, featureless disc."
+ },
+ {
+  "text": "Some scientists even guessed that steamy swamps or warm seas might lie hidden underneath."
+ },
+ {
+  "text": "To discover what was really there, we needed radar, and spacecraft.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "2",
+   "t": "A DAY LONGER THAN A YEAR"
+  },
+  "text": "Chapter two. A day longer than a year.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "spin"
+  },
+  "text": "Here is Venus's most famous oddity. It spins incredibly slowly."
+ },
+ {
+  "text": "One complete turn on its axis takes about two hundred and forty-three Earth days. That's the slowest spin of any planet in the solar system.",
+  "cap": "One complete turn on its axis takes about 243 Earth days. That's the slowest spin of any planet in the solar system."
+ },
+ {
+  "v": {
+   "type": "dayyear"
+  },
+  "text": "Meanwhile, Venus travels once around the Sun in about two hundred and twenty-five Earth days.",
+  "cap": "Meanwhile, Venus travels once around the Sun in about 225 Earth days."
+ },
+ {
+  "text": "So a single spin of Venus takes longer than a whole Venus year!",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "retro"
+  },
+  "text": "There's another twist. Venus spins backwards."
+ },
+ {
+  "text": "Seen from above the Sun's north pole, almost every planet turns anticlockwise, in the same direction it orbits. Venus turns clockwise."
+ },
+ {
+  "text": "Only Venus, and the tipped-over planet Uranus, break the pattern in such a dramatic way.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "sunpath"
+  },
+  "text": "Because of this backwards spin, the Sun on Venus rises in the west and sets in the east."
+ },
+ {
+  "text": "And because Venus spins and orbits at the same time, the time from one sunrise to the next is about one hundred and seventeen Earth days.",
+  "cap": "And because Venus spins and orbits at the same time, the time from one sunrise to the next is about 117 Earth days."
+ },
+ {
+  "text": "So a single afternoon on Venus would last for weeks.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "whyspin"
+  },
+  "text": "Why does Venus behave like this? Nobody knows for sure."
+ },
+ {
+  "text": "One idea is that a giant collision, early in its history, knocked its spin around."
+ },
+ {
+  "text": "Another is that the Sun's gravity, tugging on Venus's heavy atmosphere, slowly changed its rotation over billions of years. It may be a mixture of both.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "3",
+   "t": "BEHIND THE CLOUDS"
+  },
+  "text": "Chapter three. Behind the clouds.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "air"
+  },
+  "text": "Let's take a closer look at the air on Venus. It's not like ours at all."
+ },
+ {
+  "text": "The atmosphere is about ninety-six point five percent carbon dioxide, with about three point five percent nitrogen, and just tiny traces of other gases.",
+  "cap": "The atmosphere is about 96.5% carbon dioxide, with about 3.5% nitrogen, and just tiny traces of other gases."
+ },
+ {
+  "text": "And there's an enormous amount of it. The atmosphere of Venus is roughly ninety times more massive than Earth's.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "clouds"
+  },
+  "text": "High above the ground, between about fifty kilometres and seventy kilometres up, lies a thick layer of clouds.",
+  "cap": "High above the ground, between about 50 kilometres and 70 kilometres up, lies a thick layer of clouds."
+ },
+ {
+  "text": "They are not made of water. They're made of tiny droplets of sulfuric acid."
+ },
+ {
+  "text": "These bright clouds reflect about seventy-five percent of the sunlight that hits them. That's a big reason why Venus shines so brightly in our sky.",
+  "cap": "These bright clouds reflect about 75% of the sunlight that hits them. That's a big reason why Venus shines so brightly in our sky.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "superrotation"
+  },
+  "text": "The clouds also move astonishingly fast."
+ },
+ {
+  "text": "At the cloud tops, winds blow at up to three hundred and sixty kilometres per hour, carrying the clouds all the way around the planet in about four Earth days.",
+  "cap": "At the cloud tops, winds blow at up to 360 km/h, carrying the clouds all the way around the planet in about 4 Earth days."
+ },
+ {
+  "text": "Remember, the planet itself takes two hundred and forty-three days to turn. So the upper atmosphere is spinning about sixty times faster than the ground beneath it.",
+  "cap": "Remember, the planet itself takes 243 days to turn. So the upper atmosphere is spinning about sixty times faster than the ground beneath it."
+ },
+ {
+  "text": "Scientists call this superrotation, and they're still working out exactly what drives it."
+ },
+ {
+  "text": "Down at the surface, though, the thick air barely moves. Winds there are only a few kilometres per hour.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "4",
+   "t": "THE HOTTEST PLANET"
+  },
+  "text": "Chapter four. The hottest planet.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "hotter"
+  },
+  "text": "Now we come to the most extreme fact about Venus. It is the hottest planet in the solar system."
+ },
+ {
+  "text": "Its surface is over four hundred and sixty degrees Celsius, day and night, at the poles and at the equator. That's hot enough to melt lead.",
+  "cap": "Its surface is over 460°C, day and night, at the poles and at the equator. That's hot enough to melt lead."
+ },
+ {
+  "text": "Mercury is closer to the Sun, yet its daytime side reaches only about four hundred and thirty degrees Celsius, and its night side is freezing cold.",
+  "cap": "Mercury is closer to the Sun, yet its daytime side reaches only about 430°C, and its night side is freezing cold."
+ },
+ {
+  "text": "Venus is about one point eight times farther from the Sun than Mercury, but it's hotter. How can that be?",
+  "cap": "Venus is about 1.8 times farther from the Sun than Mercury, but it's hotter. How can that be?",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "greenhouse"
+  },
+  "text": "The answer is the greenhouse effect, taken to the extreme."
+ },
+ {
+  "text": "Some sunlight gets through the clouds and warms the ground. The warm ground then gives off heat as infrared radiation."
+ },
+ {
+  "text": "On Earth, much of that heat escapes back to space. But on Venus, the thick carbon dioxide atmosphere traps it, like a blanket that never comes off."
+ },
+ {
+  "text": "Heat builds up and up, until the surface is hotter than a pizza oven, everywhere on the planet.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "pressure"
+  },
+  "text": "Then there's the pressure."
+ },
+ {
+  "text": "Because the atmosphere is so massive, it presses down on the surface about ninety times harder than our air does on Earth.",
+  "cap": "Because the atmosphere is so massive, it presses down on the surface about 90 times harder than our air does on Earth."
+ },
+ {
+  "text": "That's like being about nine hundred metres under the sea, deep enough to crush many submarines.",
+  "cap": "That's like being about 900 metres under the sea, deep enough to crush many submarines."
+ },
+ {
+  "text": "At the surface, the air is so dense that it behaves less like a gas and more like a hot, heavy fluid.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "5",
+   "t": "HOW VENUS WENT WRONG"
+  },
+  "text": "Chapter five. How Venus went wrong.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "runaway"
+  },
+  "text": "So how did Earth's twin end up like this? Many scientists think Venus may once have been much more like Earth."
+ },
+ {
+  "text": "Billions of years ago, when the young Sun was dimmer, Venus might even have had shallow oceans of liquid water."
+ },
+ {
+  "text": "But Venus is closer to the Sun. As the Sun slowly grew brighter, the water may have started to evaporate."
+ },
+ {
+  "text": "Water vapour is itself a greenhouse gas. More heat meant more vapour, and more vapour trapped more heat. This is called a runaway greenhouse effect."
+ },
+ {
+  "text": "High in the atmosphere, sunlight split the water molecules apart, and the light hydrogen atoms escaped into space. The water was lost for ever.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "deuterium"
+  },
+  "text": "There is evidence for this. In nineteen seventy-eight, NASA's Pioneer Venus mission found that the hydrogen left on Venus contains about a hundred times more heavy hydrogen, called deuterium, than Earth's water.",
+  "cap": "There is evidence for this. In 1978, NASA's Pioneer Venus mission found that the hydrogen left on Venus contains about 100 times more heavy hydrogen, called deuterium, than Earth's water."
+ },
+ {
+  "text": "That's exactly what you'd expect if lots of lighter hydrogen had escaped over time."
+ },
+ {
+  "text": "However, not everyone agrees about the oceans. Some recent studies suggest Venus may have been too hot for liquid water, right from the very start.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "carbon"
+  },
+  "text": "What about the carbon dioxide? Earth actually has a similar amount of carbon to Venus."
+ },
+ {
+  "text": "But on Earth, most of it is locked away in rocks such as limestone, with help from oceans and living things."
+ },
+ {
+  "text": "On Venus, with no oceans to help lock it away, the carbon stayed in the air. That's why Venus is a powerful warning about how a planet's climate can change.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "6",
+   "t": "THE PLANET THAT DESTROYS MACHINES"
+  },
+  "text": "Chapter six. The planet that destroys machines.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "timeline",
+   "head": "EXPLORING VENUS",
+   "items": [
+    [
+     "1962",
+     "Mariner 2 flies past"
+    ],
+    [
+     "1970",
+     "Venera 7 lands"
+    ],
+    [
+     "1975",
+     "First surface photos"
+    ],
+    [
+     "1982",
+     "Venera 13 in colour"
+    ],
+    [
+     "1990",
+     "Magellan maps it"
+    ]
+   ]
+  },
+  "text": "Exploring Venus has been one of the hardest challenges in space science."
+ },
+ {
+  "text": "In nineteen sixty-two, NASA's Mariner 2 became the first spacecraft to successfully fly past another planet. It confirmed that Venus was extremely hot.",
+  "cap": "In 1962, NASA's Mariner 2 became the first spacecraft to successfully fly past another planet. It confirmed that Venus was extremely hot."
+ },
+ {
+  "text": "In nineteen seventy, the Soviet Union's Venaira 7 became the first spacecraft to land on another planet and send back data from the surface.",
+  "cap": "In 1970, the Soviet Union's Venera 7 became the first spacecraft to land on another planet and send back data from the surface."
+ },
+ {
+  "text": "In nineteen seventy-five, Venaira 9 sent back the first photographs ever taken on the surface of another planet.",
+  "cap": "In 1975, Venera 9 sent back the first photographs ever taken on the surface of another planet."
+ },
+ {
+  "text": "In nineteen eighty-two, Venaira 13 sent back colour pictures, showing flat slabs of rock under a yellow-orange sky.",
+  "cap": "In 1982, Venera 13 sent back colour pictures, showing flat slabs of rock under a yellow-orange sky."
+ },
+ {
+  "text": "And in nineteen ninety, NASA's Magellan orbiter arrived. Using radar to see through the clouds, it mapped about ninety-eight percent of the surface.",
+  "cap": "And in 1990, NASA's Magellan orbiter arrived. Using radar to see through the clouds, it mapped about 98% of the surface.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "lander"
+  },
+  "text": "Landing on Venus is brutal."
+ },
+ {
+  "text": "The heat and pressure crush and cook any machine. Venaira 13 was designed to last about thirty minutes on the surface.",
+  "cap": "The heat and pressure crush and cook any machine. Venera 13 was designed to last about 30 minutes on the surface."
+ },
+ {
+  "text": "Amazingly, it kept working for one hundred and twenty-seven minutes, a little over two hours, before it fell silent.",
+  "cap": "Amazingly, it kept working for 127 minutes, a little over two hours, before it fell silent."
+ },
+ {
+  "text": "No lander has survived longer on the surface of Venus. Its photographs are still some of the only close-up views we have.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "7",
+   "t": "A WORLD OF VOLCANOES"
+  },
+  "text": "Chapter seven. A world of volcanoes.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "volcanoes"
+  },
+  "text": "So what did radar reveal beneath the clouds? A world shaped by volcanoes."
+ },
+ {
+  "text": "Venus has more volcanoes than any other planet in the solar system. More than sixteen hundred large volcanoes have been identified, along with countless smaller ones.",
+  "cap": "Venus has more volcanoes than any other planet in the solar system. More than 1,600 large volcanoes have been identified, along with countless smaller ones."
+ },
+ {
+  "text": "Vast plains of hardened lava cover most of the planet.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "craters"
+  },
+  "text": "Strangely, Venus has relatively few impact craters."
+ },
+ {
+  "text": "That suggests much of its surface is young, perhaps only a few hundred million years old, which is recent for a planet that is about four point six billion years old.",
+  "cap": "That suggests much of its surface is young, perhaps only a few hundred million years old, which is recent for a planet that is about 4.6 billion years old."
+ },
+ {
+  "text": "Lava flows seem to have repaved the planet, covering up older craters.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "vent"
+  },
+  "text": "But are any of these volcanoes still active today? For a long time, nobody could say."
+ },
+ {
+  "text": "Then, in twenty twenty-three, two scientists took a fresh look at old Magellan radar images from nineteen ninety-one.",
+  "cap": "Then, in 2023, two scientists took a fresh look at old Magellan radar images from 1991."
+ },
+ {
+  "text": "They found a volcanic vent, near the volcano Maht Mons, that seemed to grow larger and change shape over about eight months.",
+  "cap": "They found a volcanic vent, near the volcano Maat Mons, that seemed to grow larger and change shape over about 8 months."
+ },
+ {
+  "text": "The most likely explanation is a volcanic eruption. Other studies have since found signs of fresh lava flows."
+ },
+ {
+  "text": "So Venus may be volcanically alive, right now.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "8",
+   "t": "LIFE IN THE CLOUDS?"
+  },
+  "text": "Chapter eight. Life in the clouds.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "cloudlife"
+  },
+  "text": "The surface of Venus is far too hostile for life as we know it. But what about higher up?"
+ },
+ {
+  "text": "About fifty kilometres above the ground, the pressure is similar to Earth's at sea level, and the temperature is surprisingly mild.",
+  "cap": "About 50 kilometres above the ground, the pressure is similar to Earth's at sea level, and the temperature is surprisingly mild."
+ },
+ {
+  "text": "Some scientists have wondered whether tiny microbes could float there, inside the cloud droplets. The acid would make it very tough, though.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "phosphine"
+  },
+  "text": "In twenty twenty, a team of astronomers reported detecting a gas called phosphine in Venus's clouds.",
+  "cap": "In 2020, a team of astronomers reported detecting a gas called phosphine in Venus's clouds."
+ },
+ {
+  "text": "On Earth, phosphine is linked to living things, so the news made headlines around the world."
+ },
+ {
+  "text": "But other researchers questioned the result. Later observations found much less phosphine, or none at all, and the claim is still debated."
+ },
+ {
+  "text": "Even if phosphine is there, it might come from chemistry or volcanoes that we don't yet understand.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "THE NEXT MISSIONS",
+   "items": [
+    "DAVINCI: a probe to dive through the air",
+    "VERITAS: a NASA radar orbiter",
+    "EnVision: a European orbiter",
+    "Planned for the 2030s"
+   ]
+  },
+  "text": "To answer these questions, we'll need to go back."
+ },
+ {
+  "text": "NASA's Da Vinci mission is designed to drop a probe through the atmosphere, tasting the gases all the way down.",
+  "cap": "NASA's DAVINCI mission is designed to drop a probe through the atmosphere, tasting the gases all the way down."
+ },
+ {
+  "text": "NASA's Veritas, and the European Space Agency's En-Vision, are planned orbiters that would map the surface in far greater detail.",
+  "cap": "NASA's VERITAS, and the European Space Agency's EnVision, are planned orbiters that would map the surface in far greater detail."
+ },
+ {
+  "text": "Their launch dates and budgets have shifted, but if they fly, they would be our first big new visits to Venus in decades.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "9",
+   "t": "VENUS IN OUR SKY"
+  },
+  "text": "Chapter nine. Venus in our sky.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "phases"
+  },
+  "text": "Finally, let's come back home, and look up."
+ },
+ {
+  "text": "Venus is so bright that it's easy to spot. People have called it the morning star or the evening star, depending on when it appears."
+ },
+ {
+  "text": "Through a telescope, Venus shows phases, just like the Moon. In sixteen ten, Galileo Galilei observed them.",
+  "cap": "Through a telescope, Venus shows phases, just like the Moon. In 1610, Galileo Galilei observed them."
+ },
+ {
+  "text": "Those phases were strong evidence that Venus orbits the Sun, not Earth, and they helped support the Sun-centred model of the solar system.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "transit"
+  },
+  "text": "Sometimes, Venus passes directly between Earth and the Sun. We see it as a tiny black dot crossing the Sun's face. This is called a transit of Venus."
+ },
+ {
+  "text": "In seventeen sixty-nine, expeditions travelled around the world, including James Cook's voyage to Tahiti, to time a transit and help measure the distance to the Sun.",
+  "cap": "In 1769, expeditions travelled around the world, including James Cook's voyage to Tahiti, to time a transit and help measure the distance to the Sun."
+ },
+ {
+  "text": "The last two transits happened in two thousand and four and twenty twelve. The next one won't happen until December 2one hundred and seventeen.",
+  "cap": "The last two transits happened in 2004 and 2012. The next one won't happen until December 2117.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "recap"
+  },
+  "text": "Venus is our closest planetary neighbour, and in some ways our twin. But it shows how differently two similar worlds can turn out."
+ },
+ {
+  "text": "A slow, backwards spin. Acid clouds. Crushing pressure. Heat that melts lead. And perhaps, active volcanoes."
+ },
+ {
+  "text": "The next time you see that bright light shining after sunset, remember: you're looking at the strangest planet next door.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "end",
+   "next": "BLACK HOLES EXPLAINED"
+  },
+  "text": "If you enjoyed this journey to Venus, please share this video with a friend who loves space, and follow Scienxo for a new science video every day."
+ }
+]
