@@ -77,6 +77,11 @@ cp ... ; git add -A; git commit -m "..."; git -c push.negotiate=true push origin
 Then Sonap: `import_media` with `channel_id` + `github_path` (video and thumbnail), then `schedule_post` with `channel_ids=[Scienxo]`, `scheduled_at` (15:00Z Short / 17:00Z long, on the right date), title, body, `tags` = the 15 hashtags, `media_ids=[video, thumbnail]`.
 If a publish time has already passed, use `publish_content` with `publish_now: true` instead.
 
+### Facebook (owner's request, 30 Dec 2026): same videos, same times
+Every Short and long video also goes to the Scienxo Facebook page (Sonap channel `11709ed6-964e-485a-91ca-492b0f01a561`, never any other page) at the SAME time as YouTube: the Short at 15:00Z (Facebook makes it a reel), the long video at 17:00Z (a post).
+`import_media` with that `channel_id` + the video's `github_path` (video only, no thumbnail), then `schedule_post` with `channel_ids=[FB id]`, same `scheduled_at`, title = YouTube title without " #Shorts", body = the YouTube description with the 15 hashtags at the end of the body (no `tags`), `media_ids=[video]`. Drop any "Tomorrow: ..." line. If the time has passed, `publish_content` with `publish_now: true` and `github_path`.
+All 20 videos up to ep010/long010 are already on the Facebook page.
+
 ## Update the sheet
 Set column I to "Scheduled" (or "Published") and column H to the real length for the rows you made.
 Also copy new tools/scenes back into `tools/scienxo/` and push, so the next run can reuse them.
