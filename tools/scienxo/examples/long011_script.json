@@ -1,0 +1,480 @@
+[
+ {
+  "v": {
+   "type": "title",
+   "icon": "blackhole",
+   "t": "BLACK HOLES",
+   "t2": "WHERE SPACE AND TIME BREAK",
+   "sub": "The darkest objects in the universe"
+  },
+  "text": "Somewhere out in space, there are places where gravity has won completely. Places so dark that nothing, not even light, can ever escape."
+ },
+ {
+  "text": "We call them black holes. They bend space, slow down time, and can swallow entire stars."
+ },
+ {
+  "text": "For a long time, many scientists doubted they were real. Today, we can hear them collide, and we've even taken their picture. So let's find out what black holes really are.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "1",
+   "t": "WHAT IS A BLACK HOLE?"
+  },
+  "text": "Chapter one. What is a black hole.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "escape"
+  },
+  "text": "To understand a black hole, start with something simple. Throw a ball into the air, and gravity pulls it back down."
+ },
+ {
+  "text": "Throw it faster, and it goes higher. Throw it at about eleven point two kilometres per second, and it would escape Earth's gravity completely. That's called the escape speed.",
+  "cap": "Throw it faster, and it goes higher. Throw it at about 11.2 km/s, and it would escape Earth's gravity completely. That's called the escape speed."
+ },
+ {
+  "text": "Now imagine a place where the escape speed is faster than light itself, which travels at about two hundred and ninety-nine thousand, seven hundred and ninety-two kilometres per second. Nothing could ever get out. That place is a black hole.",
+  "cap": "Now imagine a place where the escape speed is faster than light itself, which travels at about 299,792 km/s. Nothing could ever get out. That place is a black hole.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "compress"
+  },
+  "text": "What makes gravity that strong? Squeezing a lot of mass into a very small space."
+ },
+ {
+  "text": "If you could crush the whole Earth into a ball less than two centimetres across, roughly the size of a marble, it would become a black hole.",
+  "cap": "If you could crush the whole Earth into a ball less than 2 centimetres across, roughly the size of a marble, it would become a black hole."
+ },
+ {
+  "text": "To do the same to the Sun, which is about one point four million kilometres wide, you'd need to squeeze it into a ball only about six kilometres across.",
+  "cap": "To do the same to the Sun, which is about 1,400,000 kilometres wide, you'd need to squeeze it into a ball only about 6 kilometres across.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "A BLACK HOLE IS...",
+   "items": [
+    "Mass squeezed into a tiny space",
+    "Gravity stronger than anywhere else",
+    "Escape speed faster than light",
+    "Not a hole: matter packed tight"
+   ]
+  },
+  "text": "So a black hole isn't really a hole at all. It's an enormous amount of matter, packed so tightly that its gravity traps everything nearby, even light."
+ },
+ {
+  "text": "And because no light can escape, the black hole itself is completely black and invisible.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "2",
+   "t": "FROM DARK STARS TO EINSTEIN"
+  },
+  "text": "Chapter two. From dark stars to Einstein.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "darkstar"
+  },
+  "text": "The idea is surprisingly old. In seventeen eighty-three, an English clergyman and scientist named John Michell had a bold thought.",
+  "cap": "The idea is surprisingly old. In 1783, an English clergyman and scientist named John Michell had a bold thought."
+ },
+ {
+  "text": "He imagined a star so massive that its escape speed was faster than light. Its light would fall back, like a ball thrown upwards. He called them dark stars."
+ },
+ {
+  "text": "In seventeen ninety-six, the French scientist Pierre-Simon La-plahss suggested a similar idea. But for more than a century, it was little more than a curiosity.",
+  "cap": "In 1796, the French scientist Pierre-Simon Laplace suggested a similar idea. But for more than a century, it was little more than a curiosity.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "warp"
+  },
+  "text": "Then, in nineteen fifteen, Albert Einstein published his general theory of relativity, and changed how we think about gravity.",
+  "cap": "Then, in 1915, Albert Einstein published his general theory of relativity, and changed how we think about gravity."
+ },
+ {
+  "text": "Einstein showed that mass bends space and time together, which we call spacetime. A planet or a star makes a dip in spacetime, a bit like a heavy ball on a stretched rubber sheet."
+ },
+ {
+  "text": "Objects, and even light, follow those curves. That's what we feel as gravity.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "schwarz"
+  },
+  "text": "Just weeks later, a German astronomer named Karl Shwarts-shild found an exact solution to Einstein's equations, while serving as a soldier in the First World War.",
+  "cap": "Just weeks later, a German astronomer named Karl Schwarzschild found an exact solution to Einstein's equations, while serving as a soldier in the First World War."
+ },
+ {
+  "text": "It described a point of mass with a strange boundary around it, a distance from which nothing could return. Today, we call that distance the Shwarts-shild radius.",
+  "cap": "It described a point of mass with a strange boundary around it, a distance from which nothing could return. Today, we call that distance the Schwarzschild radius.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "timeline",
+   "head": "THE IDEA GROWS",
+   "items": [
+    [
+     "1783",
+     "Michell's dark stars"
+    ],
+    [
+     "1915",
+     "Einstein's relativity"
+    ],
+    [
+     "1916",
+     "Schwarzschild's solution"
+    ],
+    [
+     "1939",
+     "Stars can collapse"
+    ],
+    [
+     "1967",
+     "The name black hole"
+    ]
+   ]
+  },
+  "text": "Even Einstein doubted that nature would really make such objects."
+ },
+ {
+  "text": "In seventeen eighty-three, Michell imagined dark stars. In nineteen fifteen, Einstein published his theory, and in nineteen sixteen, Shwarts-shild's solution appeared in print.",
+  "cap": "In 1783, Michell imagined dark stars. In 1915, Einstein published his theory, and in 1916, Schwarzschild's solution appeared in print."
+ },
+ {
+  "text": "In nineteen thirty-nine, Robert Oppenheimer and Hartland Snyder showed that a massive dying star could collapse forever under its own gravity.",
+  "cap": "In 1939, Robert Oppenheimer and Hartland Snyder showed that a massive dying star could collapse forever under its own gravity."
+ },
+ {
+  "text": "And in nineteen sixty-seven, the physicist John Wheeler helped popularise a catchy new name: black hole.",
+  "cap": "And in 1967, the physicist John Wheeler helped popularise a catchy new name: black hole.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "3",
+   "t": "HOW BLACK HOLES ARE BORN"
+  },
+  "text": "Chapter three. How black holes are born.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "starlife"
+  },
+  "text": "So how does nature build a black hole? Many begin with the death of a giant star."
+ },
+ {
+  "text": "A star is a constant tug of war. Gravity tries to crush it inward, while the energy from nuclear fusion in its core pushes outward."
+ },
+ {
+  "text": "When a very massive star, often around twenty times the mass of the Sun or more, runs out of fuel, that outward push fails."
+ },
+ {
+  "text": "The core collapses in a fraction of a second. The outer layers can blast away in a huge explosion called a supernova."
+ },
+ {
+  "text": "If the leftover core is heavy enough, nothing can stop the collapse. It shrinks, and shrinks, until a black hole is born.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "sizes"
+  },
+  "text": "These are called stellar black holes. They usually weigh between a few and a few dozen times the mass of the Sun."
+ },
+ {
+  "text": "Astronomers estimate there may be around a hundred million of them in our Milky Way galaxy alone, though most are hard to spot.",
+  "cap": "Astronomers estimate there may be around 100 million of them in our Milky Way galaxy alone, though most are hard to spot."
+ },
+ {
+  "text": "Then there are the giants: supermassive black holes. They weigh millions, or even billions, of times as much as the Sun."
+ },
+ {
+  "text": "Almost every large galaxy seems to have one at its centre. How they grew so big, so early in the history of the universe, is still one of astronomy's great puzzles.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "4",
+   "t": "INSIDE A BLACK HOLE"
+  },
+  "text": "Chapter four. Inside a black hole.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "anatomy"
+  },
+  "text": "Let's look at the parts of a black hole, from the outside in."
+ },
+ {
+  "text": "Many black holes are surrounded by an accretion disc: gas and dust spiralling inward, rubbing together and heating up to millions of degrees. It glows brightly, often in X-rays."
+ },
+ {
+  "text": "Closer in is the photon sphere, where gravity is so strong that light can travel in a circle around the black hole."
+ },
+ {
+  "text": "Then comes the event horizon. This is the point of no return. Once anything crosses it, there's no way back out."
+ },
+ {
+  "text": "And at the very centre, according to Einstein's theory, lies the singularity, where all the mass is crushed to an infinitely small point."
+ },
+ {
+  "text": "Most physicists think that's a sign our theories break down there. To understand it, we'll need a theory that combines gravity with quantum physics.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "nosuck"
+  },
+  "text": "Here's a common myth: black holes are not cosmic vacuum cleaners. They don't suck everything in."
+ },
+ {
+  "text": "If the Sun were magically replaced by a black hole with exactly the same mass, Earth would keep orbiting just as it does now. It would only get very dark and cold."
+ },
+ {
+  "text": "You have to get very close to a black hole before its gravity becomes truly extreme.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "5",
+   "t": "FALLING IN"
+  },
+  "text": "Chapter five. Falling in.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "spaghetti"
+  },
+  "text": "So what would happen if you fell into a black hole? Let's imagine it, safely."
+ },
+ {
+  "text": "Suppose you fall in feet first. Your feet are closer to the black hole than your head, so they're pulled much harder."
+ },
+ {
+  "text": "That difference in pull is called a tidal force. Near a small black hole, it would stretch you long and thin, like spaghetti. Scientists really call this spaghettification."
+ },
+ {
+  "text": "Strangely, it's the giant black holes that are gentler. Their tidal forces at the horizon are weaker, so you could cross the event horizon in one piece, at least for a while.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "timewarp"
+  },
+  "text": "Now, imagine a friend is watching you from far away."
+ },
+ {
+  "text": "Einstein's theory says that strong gravity slows down time. Your friend would see your clock ticking slower and slower as you got closer to the horizon."
+ },
+ {
+  "text": "Your image would grow redder and dimmer, and you'd seem to freeze at the edge, before fading from view."
+ },
+ {
+  "text": "But for you, time would feel completely normal. You would cross the horizon without noticing anything special at that moment."
+ },
+ {
+  "text": "This slowing of time near gravity is real. Even here on Earth, satellite navigation systems have to correct for it.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "6",
+   "t": "FINDING THE INVISIBLE"
+  },
+  "text": "Chapter six. Finding the invisible.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "xray"
+  },
+  "text": "If black holes are black, how do we find them? We watch what they do to things around them."
+ },
+ {
+  "text": "In nineteen sixty-four, a rocket-borne detector found a powerful source of X-rays in the constellation Cygnus. It was named Cygnus X one.",
+  "cap": "In 1964, a rocket-borne detector found a powerful source of X-rays in the constellation Cygnus. It was named Cygnus X-1."
+ },
+ {
+  "text": "Astronomers later found a giant blue star there, orbiting something invisible. In the early nineteen-seventies, they realised that its unseen partner was too heavy to be anything but a black hole.",
+  "cap": "Astronomers later found a giant blue star there, orbiting something invisible. In the early 1970s, they realised that its unseen partner was too heavy to be anything but a black hole."
+ },
+ {
+  "text": "The black hole is pulling gas off its companion star. As that gas swirls inward, it gets so hot that it shines in X-rays. Today, Cygnus X one is thought to be about twenty-one times the mass of the Sun.",
+  "cap": "The black hole is pulling gas off its companion star. As that gas swirls inward, it gets so hot that it shines in X-rays. Today, Cygnus X-1 is thought to be about 21 times the mass of the Sun.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "orbits"
+  },
+  "text": "We can find the biggest black holes by watching stars move."
+ },
+ {
+  "text": "For decades, two teams, led by Reinhard Gent-sel and Andrea Ghez, tracked stars racing around the centre of our galaxy.",
+  "cap": "For decades, two teams, led by Reinhard Genzel and Andrea Ghez, tracked stars racing around the centre of our galaxy."
+ },
+ {
+  "text": "One star, called S two, completes an orbit in about sixteen years. Their paths revealed an invisible object of about four million Suns, packed into a tiny space.",
+  "cap": "One star, called S2, completes an orbit in about 16 years. Their paths revealed an invisible object of about 4 million Suns, packed into a tiny space."
+ },
+ {
+  "text": "This is Sagittarius A star, the supermassive black hole at the heart of the Milky Way, about twenty-seven thousand light-years from us.",
+  "cap": "This is Sagittarius A*, the supermassive black hole at the heart of the Milky Way, about 27,000 light-years from us."
+ },
+ {
+  "text": "In twenty twenty, Gent-sel and Ghez shared the Nobel Prize in Physics, together with Roger Pen-rose, who showed that black holes are a natural result of Einstein's theory.",
+  "cap": "In 2020, Genzel and Ghez shared the Nobel Prize in Physics, together with Roger Penrose, who showed that black holes are a natural result of Einstein's theory.",
+  "pause": 0.4
+ },
+ {
+  "text": "Black holes can also be found from the way they tug on a companion star. The closest one known, Gaia B H one, is only about sixteen hundred light-years away. Don't worry, it's far too distant to affect us.",
+  "cap": "Black holes can also be found from the way they tug on a companion star. The closest one known, Gaia BH1, is only about 1,600 light-years away. Don't worry, it's far too distant to affect us.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "7",
+   "t": "HEARING BLACK HOLES COLLIDE"
+  },
+  "text": "Chapter seven. Hearing black holes collide.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "ligo"
+  },
+  "text": "Einstein's theory made another prediction: when massive objects accelerate, they send out ripples in spacetime, called gravitational waves."
+ },
+ {
+  "text": "On the fourteenth of September, twenty fifteen, two giant detectors in the United States, called Lie-go, felt those ripples for the very first time.",
+  "cap": "On the fourteenth of September, 2015, two giant detectors in the United States, called LIGO, felt those ripples for the very first time."
+ },
+ {
+  "text": "They came from two black holes, about thirty-six and twenty-nine times the mass of the Sun, spiralling together and merging, about one point three billion light-years away.",
+  "cap": "They came from two black holes, about 36 and 29 times the mass of the Sun, spiralling together and merging, about 1.3 billion light-years away."
+ },
+ {
+  "text": "In a fraction of a second, the collision released about three Suns' worth of energy, as gravitational waves."
+ },
+ {
+  "text": "By the time the waves reached Earth, they stretched and squeezed Lie-go's four-kilometre arms by less than a thousandth of the width of a proton.",
+  "cap": "By the time the waves reached Earth, they stretched and squeezed LIGO's four-kilometre arms by less than a 1,000th of the width of a proton."
+ },
+ {
+  "text": "The discovery won the Nobel Prize in Physics in twenty seventeen. Since then, detectors have recorded hundreds of black hole collisions.",
+  "cap": "The discovery won the Nobel Prize in Physics in 2017. Since then, detectors have recorded hundreds of black hole collisions.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "8",
+   "t": "A PICTURE OF THE DARK"
+  },
+  "text": "Chapter eight. A picture of the dark.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "eht"
+  },
+  "text": "Could we ever take a photograph of a black hole? To do it, you'd need a telescope about as big as the Earth."
+ },
+ {
+  "text": "So astronomers built one, in a way. The Event Horizon Telescope links radio dishes across the world, from Hawaii to the South Pole, to work together like one giant dish."
+ },
+ {
+  "text": "In twenty nineteen, the team revealed the first image of a black hole, at the centre of a galaxy called M eighty-seven, about fifty-five million light-years away.",
+  "cap": "In 2019, the team revealed the first image of a black hole, at the centre of a galaxy called M87, about 55 million light-years away."
+ },
+ {
+  "text": "This black hole, M eighty-seven star, is about six point five billion times the mass of the Sun. The image showed a dark shadow, surrounded by a glowing ring of hot gas, just as Einstein's theory predicted.",
+  "cap": "This black hole, M87*, is about 6.5 billion times the mass of the Sun. The image showed a dark shadow, surrounded by a glowing ring of hot gas, just as Einstein's theory predicted.",
+  "pause": 0.4
+ },
+ {
+  "text": "Then, in twenty twenty-two, the same team revealed the first image of our own black hole, Sagittarius A star.",
+  "cap": "Then, in 2022, the same team revealed the first image of our own black hole, Sagittarius A*."
+ },
+ {
+  "text": "Even though the two black holes are very different in size, both images looked remarkably similar: a dark centre inside a bright ring.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "9",
+   "t": "DO BLACK HOLES LAST FOREVER?"
+  },
+  "text": "Chapter nine. Do black holes last forever.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "hawking"
+  },
+  "text": "For a long time, it seemed that black holes could only grow, never shrink. Then, in nineteen seventy-four, Stephen Hawking made a startling prediction.",
+  "cap": "For a long time, it seemed that black holes could only grow, never shrink. Then, in 1974, Stephen Hawking made a startling prediction."
+ },
+ {
+  "text": "By combining quantum physics with Einstein's gravity, he showed that black holes should give off a very faint glow. Today, it's called Hawking radiation."
+ },
+ {
+  "text": "This means that over unimaginably long times, black holes should slowly lose energy, and eventually evaporate away."
+ },
+ {
+  "text": "For a black hole with the mass of the Sun, that would take far, far longer than the thirteen point eight billion years the universe has existed so far.",
+  "cap": "For a black hole with the mass of the Sun, that would take far, far longer than the 13.8 billion years the universe has existed so far.",
+  "pause": 0.4
+ },
+ {
+  "text": "Hawking radiation has never been detected. It's far too faint to see from real black holes."
+ },
+ {
+  "text": "And it raises a deep puzzle. If a black hole evaporates, what happens to the information about everything that fell in? Physicists are still debating the answer.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "recap"
+  },
+  "text": "Black holes are where our best theories meet their limits."
+ },
+ {
+  "text": "They bend light, slow down time, rip apart stars, and shake spacetime itself. And yet, at the centre of most galaxies, they may also help shape how galaxies grow."
+ },
+ {
+  "text": "The next time you look up at the night sky, remember: hidden among the stars are millions of black holes, the darkest and strangest objects in the universe.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "end",
+   "next": "THE MOON EXPLAINED"
+  },
+  "text": "If you enjoyed this journey into black holes, please share this video with a friend who loves space, and follow Scienxo for a new science video every day."
+ }
+]

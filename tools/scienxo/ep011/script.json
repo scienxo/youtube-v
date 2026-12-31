@@ -1,0 +1,13 @@
+[
+{"scene":"hook","text":"What is a black hole? It's a place where gravity is so strong that nothing can escape. Not even light.","pause":0.35},
+{"scene":"squeeze","text":"It happens when a huge amount of mass is squeezed into a tiny space.","pause":0.15},
+{"scene":"squeeze","text":"If you could crush the whole Earth down to the size of a marble, about two centimetres across, it would become a black hole!","cap":"If you could crush the whole Earth down to the size of a marble, about 2 cm across, it would become a black hole!","pause":0.35},
+{"scene":"collapse","text":"In space, black holes form when giant stars, many times heavier than the Sun, run out of fuel. Their cores collapse under their own weight.","pause":0.35},
+{"scene":"horizon","text":"The edge of a black hole is called the event horizon. Cross it, and there's no way back out.","pause":0.35},
+{"scene":"spaghetti","text":"Fall in feet first, and gravity would pull much harder on your feet than on your head, stretching you out like spaghetti.","pause":0.15},
+{"scene":"spaghetti","text":"Scientists really call this spaghettification!","pause":0.35},
+{"scene":"time","text":"Near a black hole, even time slows down, compared with someone far away.","pause":0.35},
+{"scene":"giant","text":"At the centre of our galaxy sits a giant black hole called Sagittarius A star. It's about four million times the mass of the Sun.","cap":"At the centre of our galaxy sits a giant black hole called Sagittarius A*. It's about 4 million times the mass of the Sun.","pause":0.35},
+{"scene":"photo","text":"And in twenty nineteen, astronomers revealed the first ever image of a black hole: a dark shadow inside a glowing ring.","cap":"And in 2019, astronomers revealed the first ever image of a black hole: a dark shadow inside a glowing ring.","pause":0.35},
+{"scene":"end","text":"Follow Scienxo for more amazing space facts, and share this with a friend who loves the universe!"}
+]
