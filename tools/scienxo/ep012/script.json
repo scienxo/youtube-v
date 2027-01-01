@@ -1,0 +1,11 @@
+[
+{"scene":"hook","text":"Why does the Moon change shape? A thin crescent, a half, then a full, round moon. But the Moon itself never changes at all!","pause":0.35},
+{"scene":"halflit","text":"The Moon makes no light of its own. It shines by reflecting sunlight, and at every moment, one half of it is lit by the Sun.","pause":0.35},
+{"scene":"orbit","text":"As the Moon travels around Earth, we see different amounts of that sunlit half.","pause":0.15},
+{"scene":"orbit","text":"When the Moon is between us and the Sun, its bright side faces away. That's a dark new moon.","pause":0.15},
+{"scene":"orbit","text":"When it's on the far side of Earth, we see the whole bright face: a full moon!","pause":0.35},
+{"scene":"cycle","text":"In between come the crescents, the half moons and the gibbous moons. The whole cycle takes about twenty-nine and a half days.","cap":"In between come the crescents, the half moons and the gibbous moons. The whole cycle takes about 29.5 days.","pause":0.35},
+{"scene":"myth","text":"And no, the phases are not caused by Earth's shadow. That only happens during a lunar eclipse.","pause":0.35},
+{"scene":"sameface","text":"One more surprise: the Moon always shows us the same face, because it spins exactly once for every trip around Earth.","pause":0.35},
+{"scene":"end","text":"Follow Scienxo for more amazing space facts, and share this with a friend who loves the night sky!"}
+]

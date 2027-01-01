@@ -1,0 +1,512 @@
+[
+ {
+  "v": {
+   "type": "title",
+   "icon": "moon",
+   "t": "THE MOON",
+   "t2": "PHASES, TIDES AND ECLIPSES",
+   "sub": "Our closest neighbour in space"
+  },
+  "text": "Every night, the Moon seems to change. A thin silver curve. A glowing half. A bright, round face. Then it slowly fades away again."
+ },
+ {
+  "text": "But the Moon isn't really changing shape at all. And it does far more than light up the night. It moves our oceans, it creates eclipses, and it even affects the length of our days."
+ },
+ {
+  "text": "So let's explore the Moon: where it came from, why it has phases, how it makes the tides, and why eclipses happen.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "1",
+   "t": "MEET THE MOON"
+  },
+  "text": "Chapter one. Meet the Moon.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "meet"
+  },
+  "text": "The Moon is Earth's only natural satellite. It's about three thousand, four hundred and seventy-four kilometres across, a little more than a quarter of Earth's width.",
+  "cap": "The Moon is Earth's only natural satellite. It's about 3,474 kilometres across, a little more than a quarter of Earth's width."
+ },
+ {
+  "text": "It's also much lighter. Its gravity is only about one sixth of Earth's, so a jump that lifts you half a metre here would lift you about three metres on the Moon.",
+  "cap": "It's also much lighter. Its gravity is only about 1/6 of Earth's, so a jump that lifts you half a metre here would lift you about three metres on the Moon."
+ },
+ {
+  "v": {
+   "type": "distance"
+  },
+  "text": "On average, the Moon is about three hundred and eighty-four thousand, four hundred kilometres away. That's a big gap. You could fit about thirty Earths in a row between us and the Moon.",
+  "cap": "On average, the Moon is about 384,400 kilometres away. That's a big gap. You could fit about 30 Earths in a row between us and the Moon."
+ },
+ {
+  "text": "Even light, the fastest thing in the universe, takes about one point three seconds to make the trip.",
+  "cap": "Even light, the fastest thing in the universe, takes about 1.3 seconds to make the trip.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "temps"
+  },
+  "text": "The Moon has almost no atmosphere. There's no air to breathe, no wind, and no weather to wear things away."
+ },
+ {
+  "text": "So the temperature swings are extreme. In sunlight, the ground can reach about a hundred and twenty degrees Celsius. At night, it can drop to around minus a hundred and thirty degrees Celsius, and even colder in deep craters near the poles.",
+  "cap": "So the temperature swings are extreme. In sunlight, the ground can reach about 120°C. At night, it can drop to around minus 130°C, and even colder in deep craters near the poles."
+ },
+ {
+  "text": "And here's the key to everything in this video: the Moon makes no light of its own. It shines only because it reflects sunlight back towards us.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "2",
+   "t": "HOW THE MOON WAS BORN"
+  },
+  "text": "Chapter two. How the Moon was born.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "impact"
+  },
+  "text": "So where did the Moon come from? The leading idea is called the giant impact hypothesis."
+ },
+ {
+  "text": "About four and a half billion years ago, when Earth was very young, scientists think a body about the size of Mars crashed into it. This lost world is often called Thee-uh.",
+  "cap": "About 4.5 billion years ago, when Earth was very young, scientists think a body about the size of Mars crashed into it. This lost world is often called Theia."
+ },
+ {
+  "text": "The collision was so violent that it blasted huge amounts of melted and vaporised rock into space."
+ },
+ {
+  "text": "That debris formed a glowing ring around Earth. Over time, gravity pulled the material together, and it clumped into the Moon.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "facts",
+   "head": "CLUES TO THE MOON'S BIRTH",
+   "items": [
+    "Moon rocks match Earth's mantle",
+    "The Moon has a small iron core",
+    "Young Moon was covered in molten rock",
+    "Computer models recreate the crash"
+   ]
+  },
+  "text": "Rocks brought back by astronauts support this story. They're surprisingly similar to rocks from Earth's outer layers, as you might expect if the two bodies share a violent past."
+ },
+ {
+  "text": "The Moon also has only a small iron core, and its young surface seems to have been covered by an ocean of melted rock."
+ },
+ {
+  "text": "Scientists are still testing the details. But a giant collision is the best explanation we have so far.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "3",
+   "t": "WHY THE MOON HAS PHASES"
+  },
+  "text": "Chapter three. Why the Moon has phases.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "halflit"
+  },
+  "text": "Now, the big question: why does the Moon change shape?"
+ },
+ {
+  "text": "Think of a ball in sunlight. One half is always lit, and the other half is always in shadow. The Moon is exactly the same. At every moment, half of it is bathed in sunlight."
+ },
+ {
+  "text": "What changes is how much of that bright half we can see from Earth.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "orbit"
+  },
+  "text": "The Moon travels around Earth, and as it moves, our view of its sunlit half changes."
+ },
+ {
+  "text": "When the Moon is between Earth and the Sun, its lit side faces away from us. We see almost nothing. This is the new moon."
+ },
+ {
+  "text": "A quarter of the way around, we see half of the Moon's face lit up. Confusingly, this is called the first quarter, because the Moon has completed a quarter of its journey."
+ },
+ {
+  "text": "When the Moon is on the far side of Earth from the Sun, we see its whole sunlit face. That's a full moon."
+ },
+ {
+  "text": "Then the pattern runs in reverse, back through the last quarter, to a new moon again.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "wheel"
+  },
+  "text": "Altogether, there are eight main phases."
+ },
+ {
+  "text": "New moon, waxing crescent, first quarter and waxing gibbous. Waxing means growing."
+ },
+ {
+  "text": "Then full moon, waning gibbous, last quarter and waning crescent. Waning means shrinking. Gibbous simply means more than half lit."
+ },
+ {
+  "text": "One full cycle, from new moon to new moon, takes about twenty-nine and a half days.",
+  "cap": "One full cycle, from new moon to new moon, takes about 29.5 days.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "month"
+  },
+  "text": "But here's a twist. The Moon actually orbits Earth in about twenty-seven point three days.",
+  "cap": "But here's a twist. The Moon actually orbits Earth in about 27.3 days."
+ },
+ {
+  "text": "The phases take two days longer, because Earth is also moving around the Sun. The Moon has to travel a little further to line up with the Sun again."
+ },
+ {
+  "v": {
+   "type": "earthshine"
+  },
+  "text": "Have you ever noticed the dark part of a crescent moon glowing faintly? That's called earthshine: sunlight reflected from Earth onto the Moon, and back to us again."
+ },
+ {
+  "text": "It was explained more than five hundred years ago by Leonardo da Vinci, in the early fifteen hundreds.",
+  "cap": "It was explained more than five hundred years ago by Leonardo da Vinci, in the early 1500s.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "myth"
+  },
+  "text": "And here's a very common myth. The phases are not caused by Earth's shadow."
+ },
+ {
+  "text": "Earth's shadow only falls on the Moon during a lunar eclipse, which is something quite different. We'll come back to that soon.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "4",
+   "t": "THE FACE WE ALWAYS SEE"
+  },
+  "text": "Chapter four. The face we always see.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "locked"
+  },
+  "text": "Look at the Moon on any night, and you'll always see the same pattern of dark and light patches."
+ },
+ {
+  "text": "That's because the Moon spins on its axis exactly once for every trip around Earth. So the same side always faces us. Scientists call this tidal locking."
+ },
+ {
+  "text": "Long ago, the Moon probably spun faster. But Earth's gravity stretched it slightly and slowed its spin, until it settled into this perfect rhythm."
+ },
+ {
+  "text": "Because the Moon's orbit is a little tilted and stretched, it seems to rock gently. Over time, we can see about fifty-nine percent of its surface from Earth.",
+  "cap": "Because the Moon's orbit is a little tilted and stretched, it seems to rock gently. Over time, we can see about 59% of its surface from Earth.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "farside"
+  },
+  "text": "The other side is often called the dark side of the Moon. But that's another myth."
+ },
+ {
+  "text": "The far side gets just as much sunlight as the near side. During a new moon, when we see no light at all, the far side is in full daylight."
+ },
+ {
+  "text": "Nobody saw the far side until nineteen fifty-nine, when the Soviet probe Luna three sent back the first blurry photos. And in twenty nineteen, China's Chahng-uh four made the first soft landing there.",
+  "cap": "Nobody saw the far side until 1959, when the Soviet probe Luna 3 sent back the first blurry photos. And in 2019, China's Chang'e 4 made the first soft landing there.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "5",
+   "t": "HOW THE MOON MOVES THE OCEANS"
+  },
+  "text": "Chapter five. How the Moon moves the oceans.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "tides"
+  },
+  "text": "If you've spent time at a beach, you've seen the sea slowly rise and fall. These are the tides, and the Moon is the main cause."
+ },
+ {
+  "text": "The Moon's gravity pulls on the whole Earth, but it pulls hardest on the side facing the Moon, and weakest on the far side."
+ },
+ {
+  "text": "That difference stretches Earth's oceans into two bulges: one facing the Moon, and one on the opposite side."
+ },
+ {
+  "text": "As Earth spins, coastlines pass through both bulges. So most places get two high tides and two low tides each day.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "tideclock"
+  },
+  "text": "High tides come about every twelve hours and twenty-five minutes, not exactly twelve, because the Moon moves along its orbit while Earth turns.",
+  "cap": "High tides come about every 12 hours and 25 minutes, not exactly twelve, because the Moon moves along its orbit while Earth turns."
+ },
+ {
+  "text": "It's the same reason the Moon rises about fifty minutes later each day, on average.",
+  "cap": "It's the same reason the Moon rises about 50 minutes later each day, on average.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "springneap"
+  },
+  "text": "The Sun makes tides too, but they're less than half as strong as the Moon's."
+ },
+ {
+  "text": "At new moon and full moon, the Sun and Moon line up, and their pulls add together. We get extra high and extra low tides, called spring tides. They have nothing to do with the season."
+ },
+ {
+  "text": "At the quarter moons, the Sun and the Moon pull at right angles, partly cancelling out. The difference between high and low tide is smaller. These are neap tides.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "6",
+   "t": "ECLIPSES"
+  },
+  "text": "Chapter six. Eclipses.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "solar"
+  },
+  "text": "Now for one of nature's greatest shows: eclipses."
+ },
+ {
+  "text": "A solar eclipse happens at new moon, when the Moon passes directly between the Sun and Earth, and its shadow falls on our planet."
+ },
+ {
+  "text": "Inside the darkest part of that shadow, the Moon covers the Sun completely. The sky turns dark in the middle of the day, and the Sun's glowing outer atmosphere, the corona, appears."
+ },
+ {
+  "text": "Never look at the Sun directly, though. Even during a partial eclipse, you need proper eclipse glasses.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "coincidence"
+  },
+  "text": "Total solar eclipses depend on an amazing coincidence."
+ },
+ {
+  "text": "The Sun is about four hundred times wider than the Moon. But it's also about four hundred times farther away. So in our sky, they look almost exactly the same size.",
+  "cap": "The Sun is about 400 times wider than the Moon. But it's also about 400 times farther away. So in our sky, they look almost exactly the same size."
+ },
+ {
+  "text": "Because the Moon's distance changes, sometimes it looks slightly too small to cover the Sun. Then we see a bright ring of sunlight around it, called an annular eclipse.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "lunar"
+  },
+  "text": "A lunar eclipse is the opposite. It happens at full moon, when Earth passes directly between the Sun and the Moon."
+ },
+ {
+  "text": "Earth's shadow slowly covers the Moon. But during a total lunar eclipse, the Moon doesn't vanish. It often glows a deep coppery red."
+ },
+ {
+  "text": "That's because Earth's atmosphere bends some sunlight into the shadow. Blue light is scattered away, and mostly red light gets through. In a way, the Moon is lit by all the sunrises and sunsets on Earth at once.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "tilt"
+  },
+  "text": "So why don't we get eclipses every month?"
+ },
+ {
+  "text": "Because the Moon's orbit is tilted by about five degrees compared with Earth's path around the Sun. Most months, the Moon passes just above or below the Sun, or Earth's shadow.",
+  "cap": "Because the Moon's orbit is tilted by about 5 degrees compared with Earth's path around the Sun. Most months, the Moon passes just above or below the Sun, or Earth's shadow."
+ },
+ {
+  "text": "Only when a new or full moon happens near the points where the two paths cross do we get an eclipse."
+ },
+ {
+  "text": "And a big one is coming. On the second of August twenty twenty-seven, a total solar eclipse will cross parts of Spain, North Africa and the Middle East. Near Luxor, in Egypt, the total phase will last about six minutes and twenty-three seconds.",
+  "cap": "And a big one is coming. On 2 August 2027, a total solar eclipse will cross parts of Spain, North Africa and the Middle East. Near Luxor, in Egypt, the total phase will last about 6 minutes and 23 seconds.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "7",
+   "t": "THE MOON IS DRIFTING AWAY"
+  },
+  "text": "Chapter seven. The Moon is drifting away.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "drift"
+  },
+  "text": "Here's something surprising. The Moon is slowly moving away from us."
+ },
+ {
+  "text": "Apollo astronauts left special mirrors on the Moon. Scientists on Earth still fire lasers at them, and time how long the light takes to bounce back."
+ },
+ {
+  "text": "Those measurements show the Moon is drifting away by about three point eight centimetres every year. That's roughly as fast as your fingernails grow.",
+  "cap": "Those measurements show the Moon is drifting away by about 3.8 centimetres every year. That's roughly as fast as your fingernails grow.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "daylength"
+  },
+  "text": "The cause is the tides. The ocean bulges are dragged slightly ahead of the Moon by Earth's spin, and they tug the Moon forward, nudging it into a higher orbit."
+ },
+ {
+  "text": "At the same time, the tides act like a brake on Earth. Our days are getting longer, by roughly two milliseconds every hundred years.",
+  "cap": "At the same time, the tides act like a brake on Earth. Our days are getting longer, by roughly 2 milliseconds every 100 years."
+ },
+ {
+  "text": "It's too small to notice. But hundreds of millions of years ago, a day on Earth was only around twenty-two hours long.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "wobble"
+  },
+  "text": "The Moon helps Earth in another way, too. Its gravity keeps Earth's tilt fairly steady, which helps to keep our seasons stable over long periods of time.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "8",
+   "t": "HUMANS AND THE MOON"
+  },
+  "text": "Chapter eight. Humans and the Moon.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "calendar"
+  },
+  "text": "For thousands of years, people have used the Moon to keep time."
+ },
+ {
+  "text": "Even the word month comes from the same ancient root as Moon. Many calendars still follow the Moon's phases, including the Islamic and Chinese calendars."
+ },
+ {
+  "text": "In Sri Lanka, every full moon day is a public holiday, called Poh-yah.",
+  "cap": "In Sri Lanka, every full moon day is a public holiday, called Poya.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "galileo"
+  },
+  "text": "In sixteen ten, Galileo turned a telescope to the Moon and saw mountains and craters. It wasn't a perfect, smooth globe. It was a world.",
+  "cap": "In 1610, Galileo turned a telescope to the Moon and saw mountains and craters. It wasn't a perfect, smooth globe. It was a world.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "timeline",
+   "head": "JOURNEYS TO THE MOON",
+   "items": [
+    [
+     "1959",
+     "Luna 3 sees far side"
+    ],
+    [
+     "1969",
+     "First Moon landing"
+    ],
+    [
+     "1972",
+     "Last Apollo landing"
+    ],
+    [
+     "2019",
+     "Landing on the far side"
+    ],
+    [
+     "2026",
+     "Artemis II flyby"
+    ]
+   ]
+  },
+  "text": "Then humans went there ourselves."
+ },
+ {
+  "text": "In nineteen fifty-nine, Luna three gave us our first look at the far side.",
+  "cap": "In 1959, Luna 3 gave us our first look at the far side."
+ },
+ {
+  "text": "On the twentieth of July nineteen sixty-nine, the crew of Apollo eleven landed, and Neil Armstrong and Buzz Aldrin became the first people to walk on another world.",
+  "cap": "On 20 July 1969, the crew of Apollo 11 landed, and Neil Armstrong and Buzz Aldrin became the first people to walk on another world."
+ },
+ {
+  "text": "By the end of nineteen seventy-two, twelve people had walked on the Moon. Nobody has been back since.",
+  "cap": "By the end of 1972, 12 people had walked on the Moon. Nobody has been back since."
+ },
+ {
+  "text": "In twenty nineteen, Chahng-uh four touched down on the far side.",
+  "cap": "In 2019, Chang'e 4 touched down on the far side."
+ },
+ {
+  "text": "And in April twenty twenty-six, four astronauts on NASA's Artemis two mission flew around the Moon, the first crew to travel there in more than fifty years.",
+  "cap": "And in April 2026, 4 astronauts on NASA's Artemis II mission flew around the Moon, the first crew to travel there in more than fifty years.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "footprint"
+  },
+  "text": "Their footprints are still up there. With no wind or rain on the Moon, the Apollo footprints could last for millions of years.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "recap"
+  },
+  "text": "So, the Moon never really changes shape. We just see different parts of its sunlit half as it travels around us."
+ },
+ {
+  "text": "Its gravity lifts our oceans into tides, it lines up with the Sun to create eclipses, and it's slowly drifting away, making our days a tiny bit longer."
+ },
+ {
+  "text": "The next time you see a crescent, or a full moon rising, you'll know exactly what's happening up there.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "end",
+   "next": "SATURN'S RINGS"
+  },
+  "text": "If you enjoyed this journey to the Moon, please share this video with a friend who loves space, and follow Scienxo for a new science video every day."
+ }
+]
