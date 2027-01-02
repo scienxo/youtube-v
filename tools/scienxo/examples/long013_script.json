@@ -1,0 +1,457 @@
+[
+ {
+  "v": {
+   "type": "title",
+   "icon": "saturn",
+   "t": "SATURN'S RINGS",
+   "t2": "ICE, ROCK AND MYSTERY",
+   "sub": "The jewel of the Solar System"
+  },
+  "text": "Look at Saturn through even a small telescope, and you'll see something that seems almost unreal: a golden planet, wrapped in bright, beautiful rings."
+ },
+ {
+  "text": "They look solid, like a giant frozen disc. But they're not. And the more scientists study them, the stranger they become."
+ },
+ {
+  "text": "So what are Saturn's rings made of? How did they get there? And why might they one day disappear? Let's find out.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "1",
+   "t": "MEET SATURN"
+  },
+  "text": "Chapter one. Meet Saturn.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "meet"
+  },
+  "text": "Saturn is the sixth planet from the Sun, and the second largest, after Jupiter. It's about nine Earths wide, and you could fit around seven hundred and sixty-four Earths inside it.",
+  "cap": "Saturn is the sixth planet from the Sun, and the second largest, after Jupiter. It's about 9 Earths wide, and you could fit around 764 Earths inside it."
+ },
+ {
+  "text": "It's a gas giant, made mostly of hydrogen and helium. There's no solid surface to stand on, just thicker and thicker layers of gas and liquid."
+ },
+ {
+  "v": {
+   "type": "float"
+  },
+  "text": "And here's a famous fact: Saturn is less dense than water. If you could find a bathtub big enough, Saturn would float!",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "year"
+  },
+  "text": "Saturn is about one point four billion kilometres from the Sun, so it moves slowly. One Saturn year, a single trip around the Sun, lasts about twenty-nine and a half years.",
+  "cap": "Saturn is about 1.4 billion kilometres from the Sun, so it moves slowly. One Saturn year, a single trip around the Sun, lasts about 29.5 years."
+ },
+ {
+  "text": "It also has an enormous family of moons. In twenty twenty-five, astronomers announced 128 new ones, bringing the total to two hundred and seventy-four, more than any other planet.",
+  "cap": "It also has an enormous family of moons. In 2025, astronomers announced 128 new ones, bringing the total to 274, more than any other planet.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "2",
+   "t": "A PUZZLE FOR GALILEO"
+  },
+  "text": "Chapter two. A puzzle for Galileo.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "galileo"
+  },
+  "text": "The first person to see the rings had no idea what they were."
+ },
+ {
+  "text": "In sixteen ten, Galileo pointed his small telescope at Saturn. He saw a round planet with two strange bumps, one on each side. He thought they might be two large moons, almost touching the planet.",
+  "cap": "In 1610, Galileo pointed his small telescope at Saturn. He saw a round planet with two strange bumps, one on each side. He thought they might be two large moons, almost touching the planet."
+ },
+ {
+  "text": "Then, in sixteen twelve, the bumps vanished completely. Galileo was baffled. Later, they came back.",
+  "cap": "Then, in 1612, the bumps vanished completely. Galileo was baffled. Later, they came back.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "huygens"
+  },
+  "text": "The answer came decades later, from the Dutch scientist Christiaan Huygens."
+ },
+ {
+  "text": "With a better telescope, Huygens studied Saturn from sixteen fifty-five. In sixteen fifty-nine, he published his solution: Saturn is surrounded by a thin, flat ring that doesn't touch the planet.",
+  "cap": "With a better telescope, Huygens studied Saturn from 1655. In 1659, he published his solution: Saturn is surrounded by a thin, flat ring that doesn't touch the planet."
+ },
+ {
+  "text": "When we see that ring edge-on, it's so thin that it seems to disappear. That's what had fooled Galileo.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "division"
+  },
+  "text": "In sixteen seventy-five, the astronomer Giovanni Cassini spotted a dark gap in the ring. It's now called the Cassini Division. So there wasn't just one ring, but at least two.",
+  "cap": "In 1675, the astronomer Giovanni Cassini spotted a dark gap in the ring. It's now called the Cassini Division. So there wasn't just one ring, but at least two.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "3",
+   "t": "WHAT ARE THE RINGS MADE OF?"
+  },
+  "text": "Chapter three. What are the rings made of?.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "maxwell"
+  },
+  "text": "For a long time, nobody knew whether the rings were solid, liquid or something else."
+ },
+ {
+  "text": "In eighteen fifty-nine, the Scottish physicist James Clerk Maxwell worked it out with mathematics. A solid ring would be torn apart by Saturn's gravity, or crash into the planet.",
+  "cap": "In 1859, the Scottish physicist James Clerk Maxwell worked it out with mathematics. A solid ring would be torn apart by Saturn's gravity, or crash into the planet."
+ },
+ {
+  "text": "So, he concluded, the rings must be made of countless separate pieces, each one orbiting Saturn on its own, like a tiny moon.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "speeds"
+  },
+  "text": "In eighteen ninety-five, the American astronomer James Keeler proved it. Using the light from the rings, he showed that the inner parts move faster than the outer parts, exactly as separate orbiting pieces should.",
+  "cap": "In 1895, the American astronomer James Keeler proved it. Using the light from the rings, he showed that the inner parts move faster than the outer parts, exactly as separate orbiting pieces should."
+ },
+ {
+  "text": "The innermost particles of the main rings race around Saturn in less than six hours. At the outer edge, one trip takes about fourteen hours.",
+  "cap": "The innermost particles of the main rings race around Saturn in less than 6 hours. At the outer edge, one trip takes about 14 hours.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "particles"
+  },
+  "text": "And what are those pieces made of? Mostly water ice. More than ninety-five percent of the main rings is frozen water, with a little rock and dust mixed in.",
+  "cap": "And what are those pieces made of? Mostly water ice. More than 95% of the main rings is frozen water, with a little rock and dust mixed in."
+ },
+ {
+  "text": "The pieces come in all sizes. Many are as small as grains of sand or dust. Others are like snowballs, cars, or even houses. A few may be as big as small mountains."
+ },
+ {
+  "text": "All that clean ice reflects sunlight very well. That's why the rings shine so brightly.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "mass"
+  },
+  "text": "Yet, for all their size, the rings don't hold much material. All of it together has only about forty percent of the mass of Mymus, one of Saturn's small moons.",
+  "cap": "Yet, for all their size, the rings don't hold much material. All of it together has only about 40% of the mass of Mimas, one of Saturn's small moons.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "4",
+   "t": "WIDE BUT INCREDIBLY THIN"
+  },
+  "text": "Chapter four. Wide but incredibly thin.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "wide"
+  },
+  "text": "Saturn's main rings are enormous. From one edge to the other, they stretch about two hundred and seventy thousand kilometres, more than two thirds of the distance from Earth to the Moon.",
+  "cap": "Saturn's main rings are enormous. From one edge to the other, they stretch about 270,000 kilometres, more than two thirds of the distance from Earth to the Moon."
+ },
+ {
+  "v": {
+   "type": "thin"
+  },
+  "text": "But they're astonishingly thin. In most places, the main rings are only about ten metres thick, about the height of a three-storey building.",
+  "cap": "But they're astonishingly thin. In most places, the main rings are only about 10 metres thick, about the height of a three-storey building."
+ },
+ {
+  "text": "If you made a model of the rings as wide as a football field, it would be far thinner than a sheet of paper."
+ },
+ {
+  "text": "In a few places, Cassini saw bumps and ripples rising more than two kilometres high. But compared with their width, the rings are flatter than almost anything we know.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "edgeon"
+  },
+  "text": "Saturn is tilted, about twenty-seven degrees compared with its path around the Sun. As it travels around the Sun, we see the rings from different angles.",
+  "cap": "Saturn is tilted, about 27° compared with its path around the Sun. As it travels around the Sun, we see the rings from different angles."
+ },
+ {
+  "text": "Sometimes we look down on them, wide open. Sometimes we look from below. And roughly every fifteen years, we see them exactly edge-on.",
+  "cap": "Sometimes we look down on them, wide open. Sometimes we look from below. And roughly every 15 years, we see them exactly edge-on."
+ },
+ {
+  "text": "Then the rings almost vanish, just as they did for Galileo in sixteen twelve. The most recent time was in March twenty twenty-five. After that, the rings began to open up again.",
+  "cap": "Then the rings almost vanish, just as they did for Galileo in 1612. The most recent time was in March 2025. After that, the rings began to open up again.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "5",
+   "t": "A FAMILY OF RINGS"
+  },
+  "text": "Chapter five. A family of rings.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "ringmap"
+  },
+  "text": "Saturn doesn't have one ring. It has a whole system of them. The main rings are named with letters, in the order they were discovered."
+ },
+ {
+  "text": "Closest to the planet is the faint D ring. Then comes the C ring, and the bright B ring, the biggest and heaviest of them all."
+ },
+ {
+  "text": "After the Cassini Division comes the A ring. Then the narrow F ring, and beyond it, the faint G and E rings.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "enceladus"
+  },
+  "text": "The E ring has a surprising source."
+ },
+ {
+  "text": "It's fed by Enceladus, a small, icy moon with an ocean under its surface. Jets of water vapour and ice grains shoot out from cracks near its south pole, and some of that ice ends up in the E ring.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "phoebe"
+  },
+  "text": "And in two thousand and nine, NASA's Spitzer Space Telescope found the biggest ring of all.",
+  "cap": "And in 2009, NASA's Spitzer Space Telescope found the biggest ring of all."
+ },
+ {
+  "text": "It's a huge, dark, dusty ring linked to the distant moon Phoebe. It's tilted at a steep angle, and it's so wide that about a billion Earths could fit inside it."
+ },
+ {
+  "text": "But it's so faint that we can't see it with ordinary light. Spitzer found it by detecting its faint warmth in infrared light.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "6",
+   "t": "MOONS THAT SHAPE THE RINGS"
+  },
+  "text": "Chapter six. Moons that shape the rings.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "shepherd"
+  },
+  "text": "The rings aren't a smooth, calm disc. They're full of gaps, waves, ripples and sharp edges. And many of these features are made by moons."
+ },
+ {
+  "text": "The thin F ring is guarded by two small moons: Prometheus on the inside, and Pandora on the outside."
+ },
+ {
+  "text": "Their gravity helps to keep the ring narrow, like sheepdogs herding sheep. That's why they're called shepherd moons.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "gap"
+  },
+  "text": "Some moons live inside the rings."
+ },
+ {
+  "text": "The little moon Pan orbits inside the Enkee Gap in the A ring, and its gravity keeps the gap clear. Another tiny moon, Daphnis, makes waves in the edges of its own gap as it passes.",
+  "cap": "The little moon Pan orbits inside the Encke Gap in the A ring, and its gravity keeps the gap clear. Another tiny moon, Daphnis, makes waves in the edges of its own gap as it passes.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "resonance"
+  },
+  "text": "Even moons far outside the rings can shape them."
+ },
+ {
+  "text": "Particles at the inner edge of the Cassini Division orbit Saturn exactly twice for every single orbit of the moon Mymus. Those regular tugs add up, and help to push material out of that region.",
+  "cap": "Particles at the inner edge of the Cassini Division orbit Saturn exactly twice for every single orbit of the moon Mimas. Those regular tugs add up, and help to push material out of that region."
+ },
+ {
+  "text": "It's a bit like pushing a child on a swing: small pushes, at just the right moment, build up into a big effect.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "propeller"
+  },
+  "text": "The Cassini spacecraft also spotted tiny moonlets hidden in the rings. They're too small to clear a full gap, but they leave propeller-shaped marks behind them.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "7",
+   "t": "WHERE DID THE RINGS COME FROM?"
+  },
+  "text": "Chapter seven. Where did the rings come from?.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "roche"
+  },
+  "text": "So how did Saturn get its rings? The answer starts with a special zone around every planet, called the Roash limit.",
+  "cap": "So how did Saturn get its rings? The answer starts with a special zone around every planet, called the Roche limit."
+ },
+ {
+  "text": "Inside this zone, the planet's gravity pulls harder on the near side of a moon than on its far side. That difference stretches the moon."
+ },
+ {
+  "text": "If the moon is held together mostly by its own gravity, the stretching can tear it apart. And loose material inside the zone can't clump together to form a new moon. Saturn's main rings lie inside this zone.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "ideas"
+  },
+  "text": "Scientists have several ideas about where the ring material came from."
+ },
+ {
+  "text": "Maybe an icy moon drifted too close to Saturn and was ripped to pieces."
+ },
+ {
+  "text": "Maybe a large comet or icy object passed too close and was shredded."
+ },
+ {
+  "text": "Or maybe the rings are leftovers from the disc of material that formed Saturn and its moons, long ago.",
+  "pause": 0.4
+ },
+ {
+  "text": "The ice in the rings is surprisingly pure, which has led many scientists to favour a torn-apart moon. But nobody knows for sure yet.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "8",
+   "t": "HOW OLD ARE THE RINGS?"
+  },
+  "text": "Chapter eight. How old are the rings?.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "agedust"
+  },
+  "text": "Here's one of the biggest puzzles about Saturn. Are the rings as old as the planet, or are they much younger?"
+ },
+ {
+  "text": "Space is full of tiny grains of dust. Over time, this dust falls onto the rings and should slowly darken them, like soot on fresh snow."
+ },
+ {
+  "text": "But Saturn's rings still look bright and clean. So the Cassini mission measured how much dust is falling on them."
+ },
+ {
+  "text": "The results suggested that the rings can't be much older than about four hundred million years. That's young, compared with Saturn's age of about four and a half billion years.",
+  "cap": "The results suggested that the rings can't be much older than about 400 million years. That's young, compared with Saturn's age of about 4.5 billion years.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "debate"
+  },
+  "text": "But in twenty twenty-four, another team challenged this idea.",
+  "cap": "But in 2024, another team challenged this idea."
+ },
+ {
+  "text": "Their computer simulations showed that tiny, high-speed dust grains might vaporise when they hit the ice, instead of sticking to it. If that's true, old rings could stay clean, and they might be as old as Saturn itself."
+ },
+ {
+  "text": "So the rings might be young, or they might be ancient. The debate is still going on.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "chapter",
+   "n": "9",
+   "t": "THE RINGS ARE DISAPPEARING"
+  },
+  "text": "Chapter nine. The rings are disappearing.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "ringrain"
+  },
+  "text": "Whatever their age, the rings won't last forever."
+ },
+ {
+  "text": "Saturn's magnetic field and gravity slowly pull tiny, electrically charged ice grains out of the rings. They fall into Saturn's atmosphere as a kind of ring rain."
+ },
+ {
+  "text": "Scientists estimate that, at this rate, the main rings could be gone in about three hundred million years, or even sooner.",
+  "cap": "Scientists estimate that, at this rate, the main rings could be gone in about 300 million years, or even sooner.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "finale"
+  },
+  "text": "Some of the best measurements came from Cassini's daring final mission."
+ },
+ {
+  "text": "Cassini reached Saturn in two thousand and four, and studied it for thirteen years. In twenty seventeen, it flew twenty-two times through the narrow gap between the planet and the rings, where no spacecraft had ever been.",
+  "cap": "Cassini reached Saturn in 2004, and studied it for thirteen years. In 2017, it flew 22 times through the narrow gap between the planet and the rings, where no spacecraft had ever been."
+ },
+ {
+  "text": "Then, on the 15th of September twenty seventeen, it plunged into Saturn's atmosphere, sending back data until the very end.",
+  "cap": "Then, on the 15th of September 2017, it plunged into Saturn's atmosphere, sending back data until the very end.",
+  "pause": 0.4
+ },
+ {
+  "v": {
+   "type": "others"
+  },
+  "text": "Saturn isn't the only planet with rings. Jupiter, Uranus and Neptune all have rings too, but theirs are thin, dark and faint."
+ },
+ {
+  "text": "So we're lucky. We live at a time when Saturn wears a bright, spectacular set of rings.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "recap"
+  },
+  "text": "So, Saturn's rings are not solid. They're made of countless pieces of ice and a little rock, each one orbiting Saturn like a tiny moon."
+ },
+ {
+  "text": "They're hundreds of thousands of kilometres wide, but only about ten metres thick. Moons carve their gaps and shape their edges. And slowly, they're raining down onto the planet."
+ },
+ {
+  "text": "Their origin and their age are still a mystery. And that makes them one of the most fascinating sights in the whole Solar System.",
+  "pause": 0.6
+ },
+ {
+  "v": {
+   "type": "end",
+   "next": "HOW ROCKETS WORK"
+  },
+  "text": "If you enjoyed this trip to Saturn, please share this video with a friend who loves space, and follow Scienxo for a new science video every day."
+ }
+]
